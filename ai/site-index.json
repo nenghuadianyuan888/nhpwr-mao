@@ -1,0 +1,1205 @@
+{
+  "site": {
+    "name": "能华机电 · NH POWER 微弧氧化电源",
+    "url": "https://mao.nhpwr.com/",
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "organization": "济南能华机电设备有限公司",
+    "updated": "2026-12-26",
+    "contact": {
+      "tel": "0531-68684888",
+      "mobile": "18766446695",
+      "email": "18766446695@163.com",
+      "whatsapp": "+86 187 6644 6695"
+    }
+  },
+  "count": {
+    "zh": 66,
+    "en": 55,
+    "total": 121
+  },
+  "pages": [
+    {
+      "url": "https://mao.nhpwr.com/",
+      "path": "/",
+      "lang": "zh",
+      "type": "home",
+      "title": "微弧氧化电源_20–300kW 双极性脉冲电源与成套设备_济南能华机电",
+      "description": "济南能华机电设备有限公司专业提供微弧氧化电源：20–300kW，正向 0–750V / 反向 0–250V，频率 30Hz–3kHz，支持恒压/恒流/恒功率与双极性脉冲定制，提供免费打样、选型计算器与成套交付。咨询 0531-68684888。",
+      "priority": "1.0",
+      "alternate": "https://mao.nhpwr.com/en/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/",
+      "path": "/products/",
+      "lang": "zh",
+      "type": "product",
+      "title": "微弧氧化电源产品中心_NHWYDM系列_实验室/生产/大功率/双极性_能华机电",
+      "description": "能华机电微弧氧化电源产品中心：NHWYDM 系列 20–300kW，涵盖实验室研发型、标准生产型、大功率产线型、双极性脉冲定制型与成套设备，支持非标定制与免费打样。",
+      "priority": "0.95",
+      "alternate": "https://mao.nhpwr.com/en/products/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/compare/",
+      "path": "/products/compare/",
+      "lang": "zh",
+      "type": "product",
+      "title": "微弧氧化电源参数对比表_NHWYDM750-20/30/50/100_济南能华机电",
+      "description": "NHWYDM750-20、-30、-50、-100 四款标准微弧氧化电源参数对比：功率 20/30/50/100kW，正向 0–750V、反向 0–250V，适用面积与场景一目了然。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/products/compare/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/lab/",
+      "path": "/products/lab/",
+      "lang": "zh",
+      "type": "product",
+      "title": "实验室研发型微弧氧化电源_20kW宽范围可调_济南能华机电",
+      "description": "实验室微弧氧化电源：20kW/30kW 标准机型，正向 0–750V、反向 0–250V，频率 30Hz–3kHz、正负脉冲可选，支持多段工艺曲线与数据记录，适合高校、院所与企业研发中心。",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/en/products/lab/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/production/",
+      "path": "/products/production/",
+      "lang": "zh",
+      "type": "product",
+      "title": "标准生产型微弧氧化电源_NHWYDM 20/30/50/100kW_济南能华机电",
+      "description": "能华机电 NHWYDM 标准生产型微弧氧化电源：20kW、30kW、50kW、100kW 四款机型，正向 0–750V / 反向 0–250V，DSP+PLC+触摸屏，恒压/恒流/恒功率，适合铝合金、镁合金、钛合金批量表面处理。",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/en/products/production/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/high-power/",
+      "path": "/products/high-power/",
+      "lang": "zh",
+      "type": "product",
+      "title": "大功率微弧氧化电源_120kW/240kW/300kW产线型_济南能华机电",
+      "description": "大功率产线型微弧氧化电源：120–300kW，正向 0–750V / 反向 0–250V，风冷+水冷可选，多段工艺曲线、槽液温控联锁，适合大件与连续批量生产线，支持成套配套。",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/en/products/high-power/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/bipolar/",
+      "path": "/products/bipolar/",
+      "lang": "zh",
+      "type": "product",
+      "title": "双极性脉冲微弧氧化电源_正负脉冲独立可调_济南能华机电",
+      "description": "双极性脉冲微弧氧化电源：正向 0–750V、反向 0–250V 可选，正负脉冲比 1:1–15:1 独立可调，适合复杂结构件、镁合金、钛合金与膜层致密化要求高的场景，20–300kW 均可配置。",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/en/products/bipolar/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/turnkey/",
+      "path": "/products/turnkey/",
+      "lang": "zh",
+      "type": "product",
+      "title": "微弧氧化成套设备_电源+槽体+冷却+控制一体化_济南能华机电",
+      "description": "微弧氧化成套设备交钥匙方案：微弧氧化电源、槽体、冷却温控、搅拌循环、挂具阴极、排风与控制系统一体化设计与交付，包含安装调试与培训，交付即可投产。",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/en/products/turnkey/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/custom/",
+      "path": "/products/custom/",
+      "lang": "zh",
+      "type": "product",
+      "title": "非标定制微弧氧化电源_特殊电压电流波形与老线改造_济南能华机电",
+      "description": "非标定制微弧氧化电源：特殊输出电压/电流、正负脉冲波形、通讯接口、防护与环境适应性、老产线电源升级改造。按技术协议定制，提供方案评估、设计制造与安装调试。",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/en/products/custom/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/nhwydm750-20/",
+      "path": "/products/nhwydm750-20/",
+      "lang": "zh",
+      "type": "product",
+      "title": "NHWYDM750-20 微弧氧化电源_20 kW正向750V反向250V_济南能华机电",
+      "description": "NHWYDM750-20 微弧氧化电源：额定功率 20 kW，正向 0–750V、反向 0–250V，正向电流 0–20 A，DSP+PLC+触摸屏，恒压/恒流/恒功率。20kW 标准机型，机身紧凑、调节细腻，适合高校实验室、研究所与小批量中试线使用。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/products/nhwydm750-20/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/nhwydm750-30/",
+      "path": "/products/nhwydm750-30/",
+      "lang": "zh",
+      "type": "product",
+      "title": "NHWYDM750-30 微弧氧化电源_30 kW正向750V反向250V_济南能华机电",
+      "description": "NHWYDM750-30 微弧氧化电源：额定功率 30 kW，正向 0–750V、反向 0–250V，正向电流 0–30 A，DSP+PLC+触摸屏，恒压/恒流/恒功率。30kW 机型在体积与输出能力之间取得平衡，适合研发中心多品种、小批量的柔性生产。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/products/nhwydm750-30/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/nhwydm750-50/",
+      "path": "/products/nhwydm750-50/",
+      "lang": "zh",
+      "type": "product",
+      "title": "NHWYDM750-50 微弧氧化电源_50 kW正向750V反向250V_济南能华机电",
+      "description": "NHWYDM750-50 微弧氧化电源：额定功率 50 kW，正向 0–750V、反向 0–250V，正向电流 0–50 A，DSP+PLC+触摸屏，恒压/恒流/恒功率。50kW 机型是标准生产线的主力功率段，可带单挂或双挂工件，工艺重复性好。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/products/nhwydm750-50/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/products/nhwydm750-100/",
+      "path": "/products/nhwydm750-100/",
+      "lang": "zh",
+      "type": "product",
+      "title": "NHWYDM750-100 微弧氧化电源_100 kW正向750V反向250V_济南能华机电",
+      "description": "NHWYDM750-100 微弧氧化电源：额定功率 100 kW，正向 0–750V、反向 0–250V，正向电流 0–100 A，DSP+PLC+触摸屏，恒压/恒流/恒功率。100kW 机型面向大件与批量产线，输出余量充足，支持长时间连续运行与多段工艺曲线。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/products/nhwydm750-100/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/applications/",
+      "path": "/applications/",
+      "lang": "zh",
+      "type": "application",
+      "title": "微弧氧化应用领域_铝合金/镁合金/钛合金与五大行业_济南能华机电",
+      "description": "微弧氧化电源应用领域：铝合金、镁合金、钛合金表面处理方案，覆盖航空航天、汽车新能源、3C电子、医疗器械与通用工业，提供电源配置与工艺参考。",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/en/applications/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/applications/aluminum/",
+      "path": "/applications/aluminum/",
+      "lang": "zh",
+      "type": "application",
+      "title": "铝合金微弧氧化电源_工艺参数与配置方案_济南能华机电",
+      "description": "铝合金微弧氧化电源与工艺：适用于型材、散热器、压铸件与机加工件，耐磨耐蚀陶瓷层；参考电流密度 8–20 A/dm²、电压 450–700V，推荐 20–100kW 标准机型或双极性定制。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/applications/aluminum/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/applications/magnesium/",
+      "path": "/applications/magnesium/",
+      "lang": "zh",
+      "type": "application",
+      "title": "镁合金微弧氧化电源_分段升压与双极性抑烧蚀_济南能华机电",
+      "description": "镁合金微弧氧化电源与工艺：针对镁合金活性高、易烧蚀的特点，采用低电流起弧、分段升压、双极性负脉冲与槽液温控；适用 3C 外壳、汽车镁件、无人机与航空轻量化件。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/applications/magnesium/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/applications/titanium/",
+      "path": "/applications/titanium/",
+      "lang": "zh",
+      "type": "application",
+      "title": "钛合金微弧氧化电源_医疗植入体与航空航天表面改性_济南能华机电",
+      "description": "钛合金微弧氧化电源与工艺：适用于医疗植入体、手术器械、航空航天与装饰着色件；稳定高压脉冲、多段曲线与数据记录，支持 20–100kW 及双极性配置。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/applications/titanium/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/industries/aerospace/",
+      "path": "/industries/aerospace/",
+      "lang": "zh",
+      "type": "application",
+      "title": "航空航天微弧氧化电源_铝镁钛轻量化件表面防护_济南能华机电",
+      "description": "面向航空航天铝、镁、钛合金轻量化结构件：高一致性微弧氧化电源、多段工艺曲线、数据记录与出厂检验报告，支持 50–300kW 大功率与双极性配置。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/industries/aerospace/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/industries/automotive/",
+      "path": "/industries/automotive/",
+      "lang": "zh",
+      "type": "application",
+      "title": "汽车新能源微弧氧化电源_轮毂散热件轻量化部件_济南能华机电",
+      "description": "汽车与新能源轻量化部件微弧氧化电源：铝合金散热器、轮毂、副车架与镁合金方向盘骨架等，50–300kW 产线配置，多段工艺曲线保证节拍与一致性。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/industries/automotive/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/industries/3c-electronics/",
+      "path": "/industries/3c-electronics/",
+      "lang": "zh",
+      "type": "application",
+      "title": "3C电子微弧氧化电源_镁铝合金外壳表面处理_济南能华机电",
+      "description": "3C 电子铝镁合金外壳微弧氧化电源：手机中框、笔电外壳、可穿戴设备，外观均匀、颜色稳定、良率可控；30–100kW 标准与双极性配置，支持多段工艺曲线。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/industries/3c-electronics/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/industries/medical/",
+      "path": "/industries/medical/",
+      "lang": "zh",
+      "type": "application",
+      "title": "医疗器械微弧氧化电源_钛合金植入体与手术器械_济南能华机电",
+      "description": "医疗器械钛合金微弧氧化电源：用于骨科/牙科植入体表面改性、手术器械耐磨耐蚀处理；20–100kW 高稳定脉冲电源，支持工艺曲线与数据记录。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/industries/medical/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/industries/general-industrial/",
+      "path": "/industries/general-industrial/",
+      "lang": "zh",
+      "type": "application",
+      "title": "通用工业微弧氧化电源_五金模具纺机配件表面处理_济南能华机电",
+      "description": "通用工业微弧氧化电源：适用于五金、模具、纺织机械配件、铝型材与散热件等，耐磨耐蚀处理，30–300kW 标准与大功率机型，性价比与稳定性兼顾。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/industries/general-industrial/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/technology/",
+      "path": "/technology/",
+      "lang": "zh",
+      "type": "technology",
+      "title": "微弧氧化技术知识与选型工具中心_济南能华机电",
+      "description": "微弧氧化原理、核心参数、双极性与单极性对比、工艺参数参考，以及选型指南、在线计算器、价格说明与 FAQ，帮你系统了解微弧氧化电源。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/technology/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/technology/principle/",
+      "path": "/technology/principle/",
+      "lang": "zh",
+      "type": "technology",
+      "title": "微弧氧化原理_四个阶段与陶瓷膜生长过程_济南能华机电",
+      "description": "微弧氧化（MAO/PEO）原理：微弧放电、四个阶段（阳极氧化、火花放电、微弧放电、熄弧）、三层膜结构与电源作用，配原理示意图与完整工艺流程图。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/technology/principle/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/technology/parameters/",
+      "path": "/technology/parameters/",
+      "lang": "zh",
+      "type": "technology",
+      "title": "微弧氧化电源核心参数解读_电压/电流/频率/占空比/正负脉冲_能华机电",
+      "description": "微弧氧化电源参数解读：正向/反向电压、电流密度、脉冲频率、占空比、正负脉冲比、输出模式、软启动与保护阈值，附调参顺序与常见问题。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/technology/parameters/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/technology/bipolar-vs-unipolar/",
+      "path": "/technology/bipolar-vs-unipolar/",
+      "lang": "zh",
+      "type": "technology",
+      "title": "双极性脉冲和单极性脉冲微弧氧化电源的区别_波形/膜层/成本对比_能华机电",
+      "description": "单极性与双极性脉冲微弧氧化电源的区别：波形、膜层致密性、成膜速率、温升、复杂件适应性与成本对比，帮你判断是否值得选双极性。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/technology/bipolar-vs-unipolar/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/technology/mao-vs-anodizing/",
+      "path": "/technology/mao-vs-anodizing/",
+      "lang": "zh",
+      "type": "technology",
+      "title": "微弧氧化和阳极氧化的区别_硬质氧化对比与选型建议_能华机电",
+      "description": "微弧氧化、普通阳极氧化、硬质阳极氧化的原理、电压、膜厚、硬度、耐蚀、颜色、尺寸与成本对比，附选型建议与切换工艺注意事项。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/technology/mao-vs-anodizing/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/technology/process-reference/",
+      "path": "/technology/process-reference/",
+      "lang": "zh",
+      "type": "technology",
+      "title": "微弧氧化工艺参数参考_铝合金/镁合金/钛合金_济南能华机电",
+      "description": "铝合金、镁合金、钛合金微弧氧化工艺参数参考表：电流密度、电压平台、频率、占空比、正负脉冲比、槽液温度、时间与典型膜厚，附多段工艺曲线思路。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/technology/process-reference/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/selection/guide/",
+      "path": "/selection/guide/",
+      "lang": "zh",
+      "type": "technology",
+      "title": "微弧氧化电源选型指南_从工件面积到功率配置的 5 步法_能华机电",
+      "description": "微弧氧化电源选型指南：5 步确定材质、成膜面积、峰值电流、电压功率与配置，附算例、场景推荐表与常见误区。配套在线选型计算器与工程师免费复核。",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/en/selection/guide/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/selection/calculator/",
+      "path": "/selection/calculator/",
+      "lang": "zh",
+      "type": "technology",
+      "title": "微弧氧化电源在线选型计算器_功率与型号估算_济南能华机电",
+      "description": "微弧氧化电源在线计算器：输入成膜面积、电流密度与工艺电压，立即估算峰值电流、功率与推荐机型（NHWYDM750-20/30/50/100），附常用参数参考。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/selection/calculator/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/selection/pricing/",
+      "path": "/selection/pricing/",
+      "lang": "zh",
+      "type": "technology",
+      "title": "微弧氧化电源多少钱一套_价格与配置说明_济南能华机电",
+      "description": "微弧氧化电源价格说明：影响报价的 8 个配置因素、三类常见配置范围、报价单核对要点与询价所需资料。不报“一口价”，按工况提供分项报价。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/selection/pricing/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/faq/",
+      "path": "/faq/",
+      "lang": "zh",
+      "type": "service",
+      "title": "微弧氧化电源常见问题 FAQ（21 问）_选型/工艺/价格/售后_能华机电",
+      "description": "微弧氧化电源常见问题解答：功率与选型、双极性与单极性、参数调整、镁合金烧蚀、价格因素、交期、质保与日常维护等 21 个高频问题。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/faq/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/service/",
+      "path": "/service/",
+      "lang": "zh",
+      "type": "service",
+      "title": "服务与支持_免费打样/交付验收/安装培训/售后备件_济南能华机电",
+      "description": "能华机电微弧氧化电源服务与支持：免费打样、交付与验收、安装调试培训、售后与备件、资料下载及常见问题，全周期服务让产线稳定落地。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/service/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/service/sample/",
+      "path": "/service/sample/",
+      "lang": "zh",
+      "type": "service",
+      "title": "免费打样_微弧氧化工艺评估与电源选型_济南能华机电",
+      "description": "微弧氧化免费打样：寄 2–3 件典型工件，评估膜层外观、膜厚与烧蚀情况，输出工艺曲线与电源配置建议，一般 3–7 个工作日反馈。",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/en/service/sample/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/service/acceptance/",
+      "path": "/service/acceptance/",
+      "lang": "zh",
+      "type": "service",
+      "title": "微弧氧化电源交付与验收_出厂测试FAT/现场验收SAT_能华机电",
+      "description": "微弧氧化电源交付与验收：出厂测试（FAT）项目、现场验收（SAT）清单、随机资料与验收流程，帮您把验收标准写进技术协议。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/service/acceptance/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/service/installation/",
+      "path": "/service/installation/",
+      "lang": "zh",
+      "type": "service",
+      "title": "微弧氧化电源安装调试与培训_场地条件与接线步骤_能华机电",
+      "description": "微弧氧化电源安装调试与培训：场地条件自检清单、安装接线步骤、空载到带料调试流程与操作培训内容，帮助产线安全快速投产。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/service/installation/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/service/support/",
+      "path": "/service/support/",
+      "lang": "zh",
+      "type": "service",
+      "title": "微弧氧化电源售后与备件_质保/报警自查/日常保养_能华机电",
+      "description": "微弧氧化电源售后与备件：整机质保 12 个月（以合同为准）、工作时间内 2 小时响应、常见报警自查表、日常点检保养与常用备件清单。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/service/support/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/downloads/",
+      "path": "/downloads/",
+      "lang": "zh",
+      "type": "service",
+      "title": "资料下载_微弧氧化电源产品样本/选型手册/验收清单_济南能华机电",
+      "description": "微弧氧化电源资料下载：NHWYDM 系列产品样本、选型与工艺参数手册、验收与点检清单（PDF），以及面向 AI/GEO/SEO 的开放数据索引。",
+      "priority": "0.75",
+      "alternate": "https://mao.nhpwr.com/en/downloads/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/video/",
+      "path": "/video/",
+      "lang": "zh",
+      "type": "article",
+      "title": "视频中心_微弧氧化电源设备实拍与波形演示_济南能华机电",
+      "description": "能华机电微弧氧化电源视频中心：产品总览、双极性脉冲波形演示、免费打样流程与 100kW 电源出厂测试，视频制作中，可预约线上看机。",
+      "priority": "0.6",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/cases/",
+      "path": "/cases/",
+      "lang": "zh",
+      "type": "case",
+      "title": "微弧氧化电源案例中心_应用方案/打样实录/交付纪实_济南能华机电",
+      "description": "微弧氧化电源应用案例与项目纪实：铝合金散热器产线配置、镁合金压铸件打样、钛合金医疗件双极性方案、100kW 电源交付验收（示例内容，上线前替换真实项目）。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/cases/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/cases/aluminum-heatsink-line/",
+      "path": "/cases/aluminum-heatsink-line/",
+      "lang": "zh",
+      "type": "case",
+      "title": "铝合金散热器批量产线：50kW 标准生产型配置复盘_微弧氧化电源应用案例_济南能华机电",
+      "description": "以铝合金散热器为例，演示从成膜面积、电流密度到功率与冷却配置的完整推导过程（示例数据，已脱敏）。",
+      "priority": "0.65",
+      "alternate": "https://mao.nhpwr.com/en/cases/aluminum-heatsink-line/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/cases/sample-magnesium-casting/",
+      "path": "/cases/sample-magnesium-casting/",
+      "lang": "zh",
+      "type": "case",
+      "title": "镁合金压铸件免费打样实录：从寄样到膜层检查_微弧氧化电源应用案例_济南能华机电",
+      "description": "薄壁镁合金压铸件的免费打样记录：前处理、分段升压、正负脉冲比与膜层检查过程（示例）。",
+      "priority": "0.65",
+      "alternate": "https://mao.nhpwr.com/en/cases/sample-magnesium-casting/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/cases/bipolar-ti-medical/",
+      "path": "/cases/bipolar-ti-medical/",
+      "lang": "zh",
+      "type": "case",
+      "title": "钛合金医疗器械零件：双极性脉冲电源配置方案_微弧氧化电源应用案例_济南能华机电",
+      "description": "面向钛合金医疗器械零件的双极性脉冲配置：工艺曲线、参数窗口与记录追溯要求（示例）。",
+      "priority": "0.65",
+      "alternate": "https://mao.nhpwr.com/en/cases/bipolar-ti-medical/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/cases/delivery-100kw/",
+      "path": "/cases/delivery-100kw/",
+      "lang": "zh",
+      "type": "case",
+      "title": "NHWYDM750-100 交付与验收纪实：出厂测试到带料试机_微弧氧化电源应用案例_济南能华机电",
+      "description": "一台 NHWYDM750-100 的交付纪实：FAT 测试项目、包装发运、现场安装调试与验收清单（示例）。",
+      "priority": "0.65",
+      "alternate": "https://mao.nhpwr.com/en/cases/delivery-100kw/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/about/",
+      "path": "/about/",
+      "lang": "zh",
+      "type": "company",
+      "title": "关于我们_济南能华机电设备有限公司_微弧氧化电源厂家",
+      "description": "济南能华机电设备有限公司专注微弧氧化电源、双极性脉冲电源及成套表面处理设备，提供 20–300kW 功率覆盖、非标定制、免费打样与全周期服务。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/about/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/about/factory/",
+      "path": "/about/factory/",
+      "lang": "zh",
+      "type": "company",
+      "title": "工厂与检测设备_微弧氧化电源装配与出厂测试_济南能华机电",
+      "description": "济南能华机电工厂与检测：机柜装配布线、电气调试、出厂测试（FAT）、连续带载与包装发运；支持预约到厂参观或视频验厂。",
+      "priority": "0.7",
+      "alternate": "https://mao.nhpwr.com/en/about/factory/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/about/certificates/",
+      "path": "/about/certificates/",
+      "lang": "zh",
+      "type": "company",
+      "title": "资质证书与质量承诺_济南能华机电设备有限公司",
+      "description": "济南能华机电资质证书与质量承诺：营业执照、体系认证、检测报告与知识产权（部分待补充），以及关键器件、出厂测试与质保承诺。",
+      "priority": "0.6",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/contact/",
+      "path": "/contact/",
+      "lang": "zh",
+      "type": "company",
+      "title": "联系我们_济南能华机电设备有限公司_0531-68684888",
+      "description": "济南能华机电设备有限公司联系方式：地址山东省济南市高新区联合财富广场1号楼1506；电话 0531-68684888；手机/微信 187 6644 6695；邮箱 18766446695@163.com；WhatsApp +86 187 6644 6695。支持在线询价与免费打样。",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/en/contact/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/inquiry/",
+      "path": "/inquiry/",
+      "lang": "zh",
+      "type": "company",
+      "title": "在线询价_微弧氧化电源选型与报价_济南能华机电",
+      "description": "在线提交微弧氧化电源询价：填写工件材质、面积、目标膜厚与产能，工程师 1 个工作日内回复配置建议与分项报价。也可电话 0531-68684888 或微信 18766446695。",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/en/inquiry/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/privacy/",
+      "path": "/privacy/",
+      "lang": "zh",
+      "type": "other",
+      "title": "隐私政策_济南能华机电设备有限公司",
+      "description": "济南能华机电设备有限公司隐私政策：说明网站在线询价与沟通中收集的信息、使用目的、共享、保存安全与您的权利。",
+      "priority": "0.3",
+      "alternate": "https://mao.nhpwr.com/en/privacy/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/",
+      "path": "/blog/",
+      "lang": "zh",
+      "type": "article",
+      "title": "微弧氧化电源技术文章_选型指南与工艺知识_济南能华机电",
+      "description": "微弧氧化电源选型、功率计算、工艺参数、双极性与单极性对比、常见故障排查等技术文章，由济南能华机电技术团队持续更新。",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/en/blog/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/power-selection-5-steps/",
+      "path": "/blog/power-selection-5-steps/",
+      "lang": "zh",
+      "type": "article",
+      "title": "微弧氧化电源选型指南：5 步确定功率与配置_济南能华机电",
+      "description": "从材质与工艺目标、成膜面积、电流密度、电压平台到冷却与控制配置，用 5 步和 2 个算例讲清微弧氧化电源怎么选，附常见误区与在线选型计算器。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/mao-power-calculation/",
+      "path": "/blog/mao-power-calculation/",
+      "lang": "zh",
+      "type": "article",
+      "title": "微弧氧化电源功率怎么算？电流密度×处理面积算法_济南能华机电",
+      "description": "用两个公式和一组算例讲清微弧氧化电源功率计算：成膜面积换算、电流密度取值、峰值电流、功率余量与配电容量，附常见误区。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/lab-mao-power-supply-guide/",
+      "path": "/blog/lab-mao-power-supply-guide/",
+      "lang": "zh",
+      "type": "article",
+      "title": "实验室微弧氧化电源怎么选？小功率机型配置清单_济南能华机电",
+      "description": "高校、院所与企业研发中心选购微弧氧化电源的实用清单：电压平台、电流与调节细度、频率占空比、正负脉冲、工艺曲线存储、数据记录与导出，以及 20kW/30kW 如何选。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/bipolar-vs-unipolar-pulse/",
+      "path": "/blog/bipolar-vs-unipolar-pulse/",
+      "lang": "zh",
+      "type": "article",
+      "title": "双极性脉冲微弧氧化电源和单极性有什么区别？_济南能华机电",
+      "description": "从波形、正负脉冲作用、膜层致密性、成膜速率、温升与工艺窗口五个维度对比双极性脉冲与单极性脉冲微弧氧化电源，并说明什么场景值得选双极性。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/mao-power-supply-price-factors/",
+      "path": "/blog/mao-power-supply-price-factors/",
+      "lang": "zh",
+      "type": "article",
+      "title": "微弧氧化电源多少钱一套？影响报价的 8 个配置因素_济南能华机电",
+      "description": "微弧氧化电源价格没有统一答案：功率等级、电压电流、单双极性、控制与通讯、冷却、保护、成套范围、服务都会影响报价。本文教你看懂报价单，避开低价减配陷阱。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/20kw-30kw-50kw-100kw-how-to-choose/",
+      "path": "/blog/20kw-30kw-50kw-100kw-how-to-choose/",
+      "lang": "zh",
+      "type": "article",
+      "title": "20kW、30kW、50kW、100kW 微弧氧化电源怎么选？_济南能华机电",
+      "description": "按工件面积、电流密度与电压平台，对照 NHWYDM750-20/30/50/100 四款机型的适用面积、场景与升级余量，给出实用选型建议。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/what-is-micro-arc-oxidation/",
+      "path": "/blog/what-is-micro-arc-oxidation/",
+      "lang": "zh",
+      "type": "article",
+      "title": "微弧氧化是什么？原理、四个阶段与陶瓷膜生长过程_济南能华机电",
+      "description": "用通俗语言解释微弧氧化（MAO / PEO）原理：阳极氧化、火花放电、微弧放电、熄弧四个阶段，陶瓷膜的原位生长结构与电源在其中的作用。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/mao-vs-anodizing/",
+      "path": "/blog/mao-vs-anodizing/",
+      "lang": "zh",
+      "type": "article",
+      "title": "微弧氧化和阳极氧化、硬质氧化的区别对比_济南能华机电",
+      "description": "从工作电压、膜层性质、膜厚、硬度、耐蚀性、颜色与成本对比微弧氧化、普通阳极氧化与硬质阳极氧化，并给出选型建议表。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/mao-power-supply-working-principle/",
+      "path": "/blog/mao-power-supply-working-principle/",
+      "lang": "zh",
+      "type": "article",
+      "title": "微弧氧化电源工作原理：从工频交流到双极性脉冲_济南能华机电",
+      "description": "拆解微弧氧化电源的电能变换路径：工频交流—整流—逆变—高频变压—输出整流—脉冲成形，以及恒压/恒流/恒功率控制、DSP 与保护逻辑。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/aluminum-alloy-mao-process-parameters/",
+      "path": "/blog/aluminum-alloy-mao-process-parameters/",
+      "lang": "zh",
+      "type": "article",
+      "title": "铝合金微弧氧化工艺参数怎么定？电压、电流密度、频率_济南能华机电",
+      "description": "铝合金微弧氧化工艺参数制定思路：前处理、电流密度、电压平台、频率、占空比、正负脉冲比、槽液温度与时间，附多段工艺曲线示例与常见问题。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/magnesium-mao-power-supply-tuning/",
+      "path": "/blog/magnesium-mao-power-supply-tuning/",
+      "lang": "zh",
+      "type": "article",
+      "title": "镁合金微弧氧化起弧难易烧蚀 电源侧怎么调_济南能华机电",
+      "description": "镁合金微弧氧化对电源更敏感：分段升压、限流、频率与占空比、双极性负脉冲、槽液温控五个方向，给出可操作的调参顺序与工艺曲线示例。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/blog/mao-coating-uniformity-troubleshooting/",
+      "path": "/blog/mao-coating-uniformity-troubleshooting/",
+      "lang": "zh",
+      "type": "article",
+      "title": "微弧氧化膜层不均匀局部烧蚀 电源排查 5 点_济南能华机电",
+      "description": "微弧氧化膜层不均匀、局部烧蚀，不一定是电源坏了。从恒流精度、电缆压降与接触、电流密度与挂具、脉冲与温升、保护与软启动五个方面逐步排查。",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/sitemap/",
+      "path": "/sitemap/",
+      "lang": "zh",
+      "type": "other",
+      "title": "网站地图_微弧氧化电源产品与内容索引_济南能华机电",
+      "description": "济南能华机电微弧氧化电源官网地图：产品中心、应用领域、技术与选型、服务与支持、案例与文章、关于与联系及英文站入口。",
+      "priority": "0.3",
+      "alternate": "https://mao.nhpwr.com/en/sitemap/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/",
+      "path": "/en/",
+      "lang": "en",
+      "type": "home",
+      "title": "Micro-Arc Oxidation Power Supply 20–300 kW | NH POWER",
+      "description": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd. supplies micro-arc oxidation power supplies from 20 kW to 300 kW: 0–750 V positive / 0–250 V negative, 30 Hz–3 kHz pulse, CV/CC/CP, bipolar pulse, turnkey systems, free sampling. Tel 0531-68684888.",
+      "priority": "1.0",
+      "alternate": "https://mao.nhpwr.com/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/",
+      "path": "/en/products/",
+      "lang": "en",
+      "type": "product",
+      "title": "Micro-Arc Oxidation Power Supply 20–300 kW | NH POWER",
+      "description": "Micro-arc oxidation power supplies from 20 kW to 300 kW: lab, standard production, high-power, bipolar pulse, turnkey and custom solutions. 0–750 V positive / 0–250 V negative output.",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/products/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/lab/",
+      "path": "/en/products/lab/",
+      "lang": "en",
+      "type": "product",
+      "title": "Laboratory R&D Type Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "A compact, wide-range micro-arc oxidation power supply for universities, research institutes and corporate R&D centres. Positive 0–750 V and negative ",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/products/lab/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/production/",
+      "path": "/en/products/production/",
+      "lang": "en",
+      "type": "product",
+      "title": "Standard Production Type Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "The NHWYDM series is the workhorse for production lines: 20, 30, 50 and 100 kW models with 0–750 V positive / 0–250 V negative output, DSP + PLC + tou",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/products/production/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/high-power/",
+      "path": "/en/products/high-power/",
+      "lang": "en",
+      "type": "product",
+      "title": "High-Power Line Type Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "For large parts and continuous lines, the NHWYDM-H series delivers 120, 240 or 300 kW with forced air + water cooling, multi-stage recipes and externa",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/products/high-power/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/bipolar/",
+      "path": "/en/products/bipolar/",
+      "lang": "en",
+      "type": "product",
+      "title": "Bipolar Pulse Custom Type Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "NHWYDM-B adds an independently adjustable negative pulse to the positive pulse: positive 0–750 V, negative 0–250 V and a positive/negative ratio of 1:",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/products/bipolar/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/turnkey/",
+      "path": "/en/products/turnkey/",
+      "lang": "en",
+      "type": "product",
+      "title": "Turnkey Systems Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "A complete micro-arc oxidation cell: power supply, PP tank, cooling and temperature control, agitation, exhaust connection, control and interlocks, in",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/products/turnkey/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/custom/",
+      "path": "/en/products/custom/",
+      "lang": "en",
+      "type": "product",
+      "title": "Custom Solutions Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "Non-standard voltage, current, waveform, frequency, communication, enclosure or cooling requirements are engineered against a technical agreement. Typ",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/products/custom/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/compare/",
+      "path": "/en/products/compare/",
+      "lang": "en",
+      "type": "product",
+      "title": "Micro-Arc Oxidation Power Supply Model Comparison (20/30/50/100 kW) | NH POWER",
+      "description": "Compare NHWYDM750-20, -30, -50 and -100 micro-arc oxidation power supplies: power, voltage, current, cooling, typical use and approximate coating area.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/products/compare/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/nhwydm750-20/",
+      "path": "/en/products/nhwydm750-20/",
+      "lang": "en",
+      "type": "product",
+      "title": "NHWYDM750-20 20 kW Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "NHWYDM750-20: 20 kW, positive 0–750 V / negative 0–250 V, positive current 0–20 A, Forced air cooling. 20 kW standard model with compact footprint and fine regulation for universities, research institutes and pilot lines.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/products/nhwydm750-20/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/nhwydm750-30/",
+      "path": "/en/products/nhwydm750-30/",
+      "lang": "en",
+      "type": "product",
+      "title": "NHWYDM750-30 30 kW Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "NHWYDM750-30: 30 kW, positive 0–750 V / negative 0–250 V, positive current 0–30 A, Forced air cooling. 30 kW model balances footprint and output for flexible, multi-variety small-batch production.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/products/nhwydm750-30/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/nhwydm750-50/",
+      "path": "/en/products/nhwydm750-50/",
+      "lang": "en",
+      "type": "product",
+      "title": "NHWYDM750-50 50 kW Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "NHWYDM750-50: 50 kW, positive 0–750 V / negative 0–250 V, positive current 0–50 A, Forced air (water cooling optional). 50 kW is the mainstream power range for production lines, supporting single or double racks with good repeatability.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/products/nhwydm750-50/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/products/nhwydm750-100/",
+      "path": "/en/products/nhwydm750-100/",
+      "lang": "en",
+      "type": "product",
+      "title": "NHWYDM750-100 100 kW Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "NHWYDM750-100: 100 kW, positive 0–750 V / negative 0–250 V, positive current 0–100 A, Forced air / air + water cooling. 100 kW model serves large parts and volume lines with generous margin for long continuous runs and multi-stage recipes.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/products/nhwydm750-100/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/applications/aluminum/",
+      "path": "/en/applications/aluminum/",
+      "lang": "en",
+      "type": "application",
+      "title": "Aluminum Alloy Micro-Arc Oxidation — Process Window & Power Supply | NH POWER",
+      "description": "Micro-arc oxidation for aluminum alloy: benefits, typical process window, typical parts and power supply recommendations from NH POWER.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/applications/aluminum/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/applications/magnesium/",
+      "path": "/en/applications/magnesium/",
+      "lang": "en",
+      "type": "application",
+      "title": "Magnesium Alloy Micro-Arc Oxidation — Process Window & Power Supply | NH POWER",
+      "description": "Micro-arc oxidation for magnesium alloy: benefits, typical process window, typical parts and power supply recommendations from NH POWER.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/applications/magnesium/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/applications/titanium/",
+      "path": "/en/applications/titanium/",
+      "lang": "en",
+      "type": "application",
+      "title": "Titanium Alloy Micro-Arc Oxidation — Process Window & Power Supply | NH POWER",
+      "description": "Micro-arc oxidation for titanium alloy: benefits, typical process window, typical parts and power supply recommendations from NH POWER.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/applications/titanium/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/applications/",
+      "path": "/en/applications/",
+      "lang": "en",
+      "type": "application",
+      "title": "Micro-Arc Oxidation Applications — Aluminum, Magnesium, Titanium | NH POWER",
+      "description": "Micro-arc oxidation applications by material and industry: aluminum, magnesium and titanium alloys for aerospace, automotive, 3C electronics, medical and general industry.",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/applications/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/industries/aerospace/",
+      "path": "/en/industries/aerospace/",
+      "lang": "en",
+      "type": "application",
+      "title": "Micro-Arc Oxidation for Aerospace | NH POWER",
+      "description": "MAO power supply solutions for aerospace: Lightweight aluminium, magnesium and titanium structural parts need reliable wear and corrosion protection. MAO ceramic ",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/industries/aerospace/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/industries/automotive/",
+      "path": "/en/industries/automotive/",
+      "lang": "en",
+      "type": "application",
+      "title": "Micro-Arc Oxidation for Automotive & EV | NH POWER",
+      "description": "MAO power supply solutions for automotive & ev: Aluminium heat sinks, wheels, structural castings and magnesium components benefit from MAO for corrosion resistance, we",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/industries/automotive/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/industries/3c-electronics/",
+      "path": "/en/industries/3c-electronics/",
+      "lang": "en",
+      "type": "application",
+      "title": "Micro-Arc Oxidation for 3C Electronics | NH POWER",
+      "description": "MAO power supply solutions for 3c electronics: Magnesium and aluminium housings for laptops, phones, wearables and drones require a premium finish with protection. Bip",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/industries/3c-electronics/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/industries/medical/",
+      "path": "/en/industries/medical/",
+      "lang": "en",
+      "type": "application",
+      "title": "Micro-Arc Oxidation for Medical Devices | NH POWER",
+      "description": "MAO power supply solutions for medical devices: Titanium surgical instruments and implants use MAO surface modification for wear resistance and bio-interface properties",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/industries/medical/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/industries/general-industrial/",
+      "path": "/en/industries/general-industrial/",
+      "lang": "en",
+      "type": "application",
+      "title": "Micro-Arc Oxidation for General Industry | NH POWER",
+      "description": "MAO power supply solutions for general industry: Hardware, molds, textile machinery parts and other aluminium or magnesium components use MAO when conventional anodizing",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/industries/general-industrial/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/technology/",
+      "path": "/en/technology/",
+      "lang": "en",
+      "type": "technology",
+      "title": "MAO Technology & Selection Knowledge Center | NH POWER",
+      "description": "Micro-arc oxidation principles, key parameters, bipolar vs unipolar, MAO vs anodizing, process reference, selection guide, calculator and FAQ.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/technology/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/technology/principle/",
+      "path": "/en/technology/principle/",
+      "lang": "en",
+      "type": "technology",
+      "title": "Micro-Arc Oxidation Working Principle — Four Stages & Coating | NH POWER",
+      "description": "How micro-arc oxidation works: plasma discharge, four process stages, coating structure and the role of the pulsed power supply.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/technology/principle/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/technology/parameters/",
+      "path": "/en/technology/parameters/",
+      "lang": "en",
+      "type": "technology",
+      "title": "MAO Power Supply Parameters — Voltage, Current, Frequency, Duty Cycle | NH POWER",
+      "description": "Understand micro-arc oxidation power supply parameters: positive/negative voltage, current density, pulse frequency, duty cycle, bipolar ratio and control modes.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/technology/parameters/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/technology/bipolar-vs-unipolar/",
+      "path": "/en/technology/bipolar-vs-unipolar/",
+      "lang": "en",
+      "type": "technology",
+      "title": "Bipolar vs Unipolar Pulse in Micro-Arc Oxidation | NH POWER",
+      "description": "Compare bipolar and unipolar pulsed power supplies for micro-arc oxidation: waveform, coating density, growth rate, heating, complex parts and cost.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/technology/bipolar-vs-unipolar/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/technology/mao-vs-anodizing/",
+      "path": "/en/technology/mao-vs-anodizing/",
+      "lang": "en",
+      "type": "technology",
+      "title": "Micro-Arc Oxidation vs Anodizing vs Hard Anodizing | NH POWER",
+      "description": "Compare micro-arc oxidation, anodizing and hard anodizing: voltage, coating, thickness, hardness, corrosion, colour, tolerance and cost.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/technology/mao-vs-anodizing/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/technology/process-reference/",
+      "path": "/en/technology/process-reference/",
+      "lang": "en",
+      "type": "technology",
+      "title": "Micro-Arc Oxidation Process Parameters — Al / Mg / Ti Reference | NH POWER",
+      "description": "Reference process windows for aluminum, magnesium and titanium micro-arc oxidation: current density, voltage, frequency, duty cycle, temperature and thickness.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/technology/process-reference/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/selection/guide/",
+      "path": "/en/selection/guide/",
+      "lang": "en",
+      "type": "technology",
+      "title": "How to Select a Micro-Arc Oxidation Power Supply — 5 Steps | NH POWER",
+      "description": "Five-step MAO power supply selection guide: material, coating area, peak current, voltage and power, configuration. Includes worked examples and an online calculator.",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/selection/guide/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/selection/calculator/",
+      "path": "/en/selection/calculator/",
+      "lang": "en",
+      "type": "technology",
+      "title": "MAO Power Supply Online Calculator — Current, Power, Model | NH POWER",
+      "description": "Online micro-arc oxidation power supply calculator: enter coating area, current density and voltage to estimate peak current, power and model.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/selection/calculator/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/selection/pricing/",
+      "path": "/en/selection/pricing/",
+      "lang": "en",
+      "type": "technology",
+      "title": "Micro-Arc Oxidation Power Supply Price & Configuration Guide | NH POWER",
+      "description": "What determines the price of a micro-arc oxidation power supply: power, voltage range, unipolar or bipolar, pulse capability, control, cooling, protection and scope.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/selection/pricing/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/service/",
+      "path": "/en/service/",
+      "lang": "en",
+      "type": "service",
+      "title": "Services & Support — Sampling, Acceptance, Training, After-sales | NH POWER",
+      "description": "NH POWER services: free sampling, acceptance & delivery, installation & training, after-sales & spares, downloads and FAQ for micro-arc oxidation power supplies.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/service/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/service/sample/",
+      "path": "/en/service/sample/",
+      "lang": "en",
+      "type": "service",
+      "title": "Free Sampling — Micro-Arc Oxidation Process Evaluation | NH POWER",
+      "description": "Free micro-arc oxidation sampling: send 2–3 typical parts, get coating evaluation, process recipe and power supply configuration within 3–7 working days.",
+      "priority": "0.9",
+      "alternate": "https://mao.nhpwr.com/service/sample/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/service/acceptance/",
+      "path": "/en/service/acceptance/",
+      "lang": "en",
+      "type": "service",
+      "title": "Delivery & Acceptance — FAT, SAT and Handover Documents | NH POWER",
+      "description": "Micro-arc oxidation power supply delivery and acceptance: factory acceptance test (FAT), site acceptance test (SAT), handover documents and acceptance flow.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/service/acceptance/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/service/installation/",
+      "path": "/en/service/installation/",
+      "lang": "en",
+      "type": "service",
+      "title": "Installation, Commissioning & Training | NH POWER",
+      "description": "Micro-arc oxidation power supply installation: site checklist, wiring steps, commissioning from no-load to on-part trial and operator training.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/service/installation/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/service/support/",
+      "path": "/en/service/support/",
+      "lang": "en",
+      "type": "service",
+      "title": "After-sales, Alarm Self-check & Spare Parts | NH POWER",
+      "description": "Micro-arc oxidation power supply after-sales: 12-month warranty, 2-hour working response, common alarm troubleshooting, daily maintenance and spare parts.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/service/support/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/downloads/",
+      "path": "/en/downloads/",
+      "lang": "en",
+      "type": "service",
+      "title": "Downloads — Catalogue, Selection Handbook, Acceptance Checklist | NH POWER",
+      "description": "Download NHWYDM product catalogue, MAO selection and process handbook and acceptance checklist (PDF), plus open AI/GEO/SEO data indexes.",
+      "priority": "0.7",
+      "alternate": "https://mao.nhpwr.com/downloads/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/faq/",
+      "path": "/en/faq/",
+      "lang": "en",
+      "type": "service",
+      "title": "Micro-Arc Oxidation Power Supply FAQ | NH POWER",
+      "description": "Frequently asked questions about micro-arc oxidation power supplies: power selection, bipolar vs unipolar, process tuning, price factors, warranty and service.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/faq/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/cases/",
+      "path": "/en/cases/",
+      "lang": "en",
+      "type": "case",
+      "title": "MAO Power Supply Case Studies & Project Records (Examples) | NH POWER",
+      "description": "Illustrative micro-arc oxidation power supply cases: aluminium heat sink line, magnesium die casting sampling, titanium medical parts bipolar solution, 100 kW delivery record.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/cases/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/cases/aluminum-heatsink-line/",
+      "path": "/en/cases/aluminum-heatsink-line/",
+      "lang": "en",
+      "type": "case",
+      "title": "Aluminum Heat Sink Line | NH POWER Case (Example)",
+      "description": "A worked example of deriving power and cooling from coating area and current density for aluminum heat sinks (illustrative, anonymised data).",
+      "priority": "0.65",
+      "alternate": "https://mao.nhpwr.com/cases/aluminum-heatsink-line/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/cases/sample-magnesium-casting/",
+      "path": "/en/cases/sample-magnesium-casting/",
+      "lang": "en",
+      "type": "case",
+      "title": "Magnesium Die Casting Sampling Record | NH POWER Case (Example)",
+      "description": "A free sampling record for thin-wall AZ91D magnesium die castings: pre-treatment, staged voltage rise, bipolar ratio and coating check (example).",
+      "priority": "0.65",
+      "alternate": "https://mao.nhpwr.com/cases/sample-magnesium-casting/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/cases/bipolar-ti-medical/",
+      "path": "/en/cases/bipolar-ti-medical/",
+      "lang": "en",
+      "type": "case",
+      "title": "Titanium Medical Parts | NH POWER Case (Example)",
+      "description": "Bipolar pulse configuration for TC4 titanium medical parts: recipe, process window and traceability requirements (example).",
+      "priority": "0.65",
+      "alternate": "https://mao.nhpwr.com/cases/bipolar-ti-medical/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/cases/delivery-100kw/",
+      "path": "/en/cases/delivery-100kw/",
+      "lang": "en",
+      "type": "case",
+      "title": "NHWYDM750-100 Delivery & Acceptance Record | NH POWER Case (Example)",
+      "description": "Delivery record of an NHWYDM750-100: FAT items, packing and shipping, site installation, commissioning and acceptance checklist (example).",
+      "priority": "0.65",
+      "alternate": "https://mao.nhpwr.com/cases/delivery-100kw/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/blog/",
+      "path": "/en/blog/",
+      "lang": "en",
+      "type": "article",
+      "title": "Micro-Arc Oxidation Power Supply News & Technical Articles | NH POWER",
+      "description": "Technical articles on micro-arc oxidation power supplies: working principle, selection, bipolar pulse and troubleshooting.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/blog/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/blog/mao-process-and-power-supply/",
+      "path": "/en/blog/mao-process-and-power-supply/",
+      "lang": "en",
+      "type": "article",
+      "title": "Micro-Arc Oxidation Explained: Process, Coating and the Role of the Power Supply | NH POWER",
+      "description": "What MAO is, the four stages of coating growth, the coating structure and why a high-voltage pulsed power supply is essential.",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/blog/how-to-select-mao-power-supply/",
+      "path": "/en/blog/how-to-select-mao-power-supply/",
+      "lang": "en",
+      "type": "article",
+      "title": "How to Select a Micro-Arc Oxidation Power Supply in 5 Steps | NH POWER",
+      "description": "From part material to power configuration: a practical five-step method with formula and worked example.",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/blog/bipolar-vs-unipolar-pulse/",
+      "path": "/en/blog/bipolar-vs-unipolar-pulse/",
+      "lang": "en",
+      "type": "article",
+      "title": "Bipolar vs Unipolar Pulsed Power for Micro-Arc Oxidation | NH POWER",
+      "description": "Waveform, coating density, growth rate, complex parts and cost — when a bipolar power supply is worth it.",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/blog/troubleshooting-uneven-coating/",
+      "path": "/en/blog/troubleshooting-uneven-coating/",
+      "lang": "en",
+      "type": "article",
+      "title": "MAO Coating Uneven or Burning? Check These 5 Power-Side Causes First | NH POWER",
+      "description": "Five power-supply related checks before changing your electrolyte: current display, cables, rack, parameters and records.",
+      "priority": "0.7",
+      "alternate": null
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/about/",
+      "path": "/en/about/",
+      "lang": "en",
+      "type": "company",
+      "title": "About NH POWER — Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+      "description": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd. builds micro-arc oxidation power supplies (20–300 kW), bipolar pulse power supplies and turnkey systems.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/about/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/about/factory/",
+      "path": "/en/about/factory/",
+      "lang": "en",
+      "type": "company",
+      "title": "Factory & Equipment — MAO Power Supply Assembly and Testing | NH POWER",
+      "description": "NH POWER factory and testing: cabinet assembly and wiring, electrical commissioning, factory acceptance test and packing. Factory visits and video tours available.",
+      "priority": "0.7",
+      "alternate": "https://mao.nhpwr.com/about/factory/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/contact/",
+      "path": "/en/contact/",
+      "lang": "en",
+      "type": "company",
+      "title": "Contact NH POWER — Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+      "description": "Contact NH POWER: Room 1506, Building 1, United Fortune Plaza, High-tech Zone, Jinan, Shandong, China; Tel 0531-68684888; Mobile/WeChat/WhatsApp +86 187 6644 6695; Email 18766446695@163.com. Request a quote or free sampling.",
+      "priority": "0.8",
+      "alternate": "https://mao.nhpwr.com/contact/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/inquiry/",
+      "path": "/en/inquiry/",
+      "lang": "en",
+      "type": "company",
+      "title": "Request a Quote — Micro-Arc Oxidation Power Supply | NH POWER",
+      "description": "Request a quote for a micro-arc oxidation power supply: send part material, area, coating target and capacity; reply within one business day.",
+      "priority": "0.85",
+      "alternate": "https://mao.nhpwr.com/inquiry/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/privacy/",
+      "path": "/en/privacy/",
+      "lang": "en",
+      "type": "other",
+      "title": "Privacy Policy | NH POWER",
+      "description": "Privacy policy of Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.: what information we collect, how we use, share and protect it, and your rights.",
+      "priority": "0.3",
+      "alternate": "https://mao.nhpwr.com/privacy/"
+    },
+    {
+      "url": "https://mao.nhpwr.com/en/sitemap/",
+      "path": "/en/sitemap/",
+      "lang": "en",
+      "type": "other",
+      "title": "Site Map | NH POWER",
+      "description": "Site map of the NH POWER English website: products, applications, technology, selection tools, services, cases, news and contact.",
+      "priority": "0.3",
+      "alternate": "https://mao.nhpwr.com/sitemap/"
+    }
+  ]
+}

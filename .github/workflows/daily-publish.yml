@@ -1,0 +1,54 @@
+name: Daily publish (10 articles + IndexNow)
+
+on:
+  schedule:
+    # 每天 00:10 UTC = 北京时间 08:10
+    - cron: '10 0 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '要发布的队列日期 YYYY-MM-DD（默认取北京时间今天）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publish queued articles
+        id: pub
+        env:
+          INDEXNOW_KEY: ${{ vars.INDEXNOW_KEY }}
+          SITE_HOST: ${{ vars.SITE_HOST }}
+          BASE_URL: ${{ vars.BASE_URL }}
+        run: |
+          DATE="${{ github.event.inputs.date }}"
+          if [ -z "$DATE" ]; then DATE=$(TZ=Asia/Shanghai date +%F); fi
+          python3 _build/daily_publish.py --date "$DATE" | tee publish.log
+          URLS=$(grep '^PUBLISHED=' publish.log | head -1 | cut -d= -f2-)
+          echo "urls=$URLS" >> "$GITHUB_OUTPUT"
+          if [ -n "$URLS" ]; then echo "published=1" >> "$GITHUB_OUTPUT"; else echo "published=0" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Commit and push
+        if: steps.pub.outputs.published == '1'
+        run: |
+          git config user.name "nhpwr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "content: daily publish $(TZ=Asia/Shanghai date +%F)"
+          git push

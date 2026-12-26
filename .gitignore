@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+_build/shots/
+_build/assets_src/
+_build/pdf_src/
+.DS_Store

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /en/thanks/
+Disallow: /thanks/
+
+Sitemap: https://mao.nhpwr.com/sitemap.xml

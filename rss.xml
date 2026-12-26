@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>能华机电 · 微弧氧化电源技术文章 | NH POWER MAO Power Supply</title>
+  <link>https://mao.nhpwr.com/</link>
+  <atom:link href="https://mao.nhpwr.com/rss.xml" rel="self" type="application/rss+xml"/>
+  <description>微弧氧化电源选型、工艺参数、双极性脉冲与应用知识，由济南能华机电设备有限公司技术团队更新。</description>
+  <language>zh-CN</language>
+  <lastBuildDate>2026-12-26T08:00:00+08:00</lastBuildDate>
+  <item>
+    <title>微弧氧化电源选型指南：从工件面积到功率配置的 5 步法</title>
+    <link>https://mao.nhpwr.com/blog/power-selection-5-steps/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/power-selection-5-steps/</guid>
+    <pubDate>2026-12-26T08:00:00+08:00</pubDate>
+    <description>选型不是“功率越大越保险”。按 5 步走：定材质与目标 → 算成膜面积 → 算峰值电流 → 定电压与功率 → 选配置，并留 20%–30% 余量。</description>
+  </item>
+  <item>
+    <title>微弧氧化电源功率怎么算？电流密度×处理面积的实用算法</title>
+    <link>https://mao.nhpwr.com/blog/mao-power-calculation/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-power-calculation/</guid>
+    <pubDate>2026-12-24T08:00:00+08:00</pubDate>
+    <description>记住两个公式：I = J × S，P = U × I ÷ 1000，再乘 1.2–1.3 的余量。关键在于单位统一、面积算对，以及最大电流与最高电压同时满足。</description>
+  </item>
+  <item>
+    <title>实验室微弧氧化电源怎么选？小功率机型配置清单</title>
+    <link>https://mao.nhpwr.com/blog/lab-mao-power-supply-guide/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/lab-mao-power-supply-guide/</guid>
+    <pubDate>2026-12-22T08:00:00+08:00</pubDate>
+    <description>实验室电源买的不是“功率”，而是参数可调范围、调节细度、重复性与数据记录能力。20kW 还是 30kW？一份可直接对照的配置清单。</description>
+  </item>
+  <item>
+    <title>双极性脉冲和单极性脉冲微弧氧化电源有什么区别？</title>
+    <link>https://mao.nhpwr.com/blog/bipolar-vs-unipolar-pulse/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/bipolar-vs-unipolar-pulse/</guid>
+    <pubDate>2026-12-20T08:00:00+08:00</pubDate>
+    <description>单极性是“只往前推”，双极性是“推一下、松一下、再拉一下”。负脉冲能促进致密化、抑制局部过热，但并非万能——要看工件、槽液与目标。</description>
+  </item>
+  <item>
+    <title>微弧氧化电源多少钱一套？影响报价的 8 个配置因素</title>
+    <link>https://mao.nhpwr.com/blog/mao-power-supply-price-factors/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-power-supply-price-factors/</guid>
+    <pubDate>2026-12-18T08:00:00+08:00</pubDate>
+    <description>不报笼统的“一口价”，而是拆开 8 个配置因素教你看报价：同样叫 50kW，价格可能差一倍，差别都藏在配置单里。</description>
+  </item>
+  <item>
+    <title>20kW、30kW、50kW、100kW 微弧氧化电源怎么选？</title>
+    <link>https://mao.nhpwr.com/blog/20kw-30kw-50kw-100kw-how-to-choose/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/20kw-30kw-50kw-100kw-how-to-choose/</guid>
+    <pubDate>2026-12-16T08:00:00+08:00</pubDate>
+    <description>四款标准机型怎么选？一张表看清 20/30/50/100kW 的电流、适用面积与典型场景，再记住“订单面积会涨就选大一档”。</description>
+  </item>
+  <item>
+    <title>Micro-Arc Oxidation Explained: Process, Coating and the Role of the Power Supply</title>
+    <link>https://mao.nhpwr.com/en/blog/mao-process-and-power-supply/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/en/blog/mao-process-and-power-supply/</guid>
+    <pubDate>2026-12-15T08:00:00+08:00</pubDate>
+    <description>What MAO is, the four stages of coating growth, the coating structure and why a high-voltage pulsed power supply is essential.</description>
+  </item>
+  <item>
+    <title>微弧氧化是什么？原理、四个阶段与陶瓷膜生长过程</title>
+    <link>https://mao.nhpwr.com/blog/what-is-micro-arc-oxidation/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/what-is-micro-arc-oxidation/</guid>
+    <pubDate>2026-12-14T08:00:00+08:00</pubDate>
+    <description>微弧氧化不是“镀一层”，而是在铝、镁、钛表面原位“长”出一层陶瓷膜。理解起弧、生长、致密与熄弧四个阶段，才能把电源参数调到位。</description>
+  </item>
+  <item>
+    <title>微弧氧化和阳极氧化、硬质氧化有什么区别？</title>
+    <link>https://mao.nhpwr.com/blog/mao-vs-anodizing/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-vs-anodizing/</guid>
+    <pubDate>2026-12-12T08:00:00+08:00</pubDate>
+    <description>普通阳极氧化擅长着色与外观，硬质氧化主打高硬度，微弧氧化则把“陶瓷层”长在铝镁钛里。三者不是谁替代谁，而是按场景选。</description>
+  </item>
+  <item>
+    <title>微弧氧化电源的工作原理：从工频交流到双极性脉冲</title>
+    <link>https://mao.nhpwr.com/blog/mao-power-supply-working-principle/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-power-supply-working-principle/</guid>
+    <pubDate>2026-12-10T08:00:00+08:00</pubDate>
+    <description>工频交流进来，出来的是一串可调的高压脉冲。中间要经过整流、逆变、高频变压、输出整流与脉冲成形，还要有毫秒级的限流保护。</description>
+  </item>
+  <item>
+    <title>铝合金微弧氧化工艺参数怎么定？</title>
+    <link>https://mao.nhpwr.com/blog/aluminum-alloy-mao-process-parameters/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/aluminum-alloy-mao-process-parameters/</guid>
+    <pubDate>2026-12-08T08:00:00+08:00</pubDate>
+    <description>没有放之四海而皆准的“配方”，但有一套可复现的调参顺序：先定电流密度与电压平台，再调频率/占空比，最后用分段曲线收尾。</description>
+  </item>
+  <item>
+    <title>How to Select a Micro-Arc Oxidation Power Supply in 5 Steps</title>
+    <link>https://mao.nhpwr.com/en/blog/how-to-select-mao-power-supply/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/en/blog/how-to-select-mao-power-supply/</guid>
+    <pubDate>2026-12-08T08:00:00+08:00</pubDate>
+    <description>From part material to power configuration: a practical five-step method with formula and worked example.</description>
+  </item>
+  <item>
+    <title>镁合金微弧氧化起弧难、易烧蚀，电源侧怎么调？</title>
+    <link>https://mao.nhpwr.com/blog/magnesium-mao-power-supply-tuning/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/magnesium-mao-power-supply-tuning/</guid>
+    <pubDate>2026-12-06T08:00:00+08:00</pubDate>
+    <description>镁合金活性高、膜层长得快，电源调得太“猛”就会局部烧蚀。记住三句话：低电流起步、分段升压、负脉冲收尾。</description>
+  </item>
+  <item>
+    <title>微弧氧化膜层不均匀、局部烧蚀？先从电源排查这 5 点</title>
+    <link>https://mao.nhpwr.com/blog/mao-coating-uniformity-troubleshooting/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-coating-uniformity-troubleshooting/</guid>
+    <pubDate>2026-12-04T08:00:00+08:00</pubDate>
+    <description>膜层花、边角焦、厚度差一倍——先别急着怀疑电源主板。按“电流准不准、压降大不大、挂具行不行、参数猛不猛、保护有没有动作”五步排查。</description>
+  </item>
+  <item>
+    <title>Bipolar vs Unipolar Pulsed Power for Micro-Arc Oxidation</title>
+    <link>https://mao.nhpwr.com/en/blog/bipolar-vs-unipolar-pulse/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/en/blog/bipolar-vs-unipolar-pulse/</guid>
+    <pubDate>2026-11-30T08:00:00+08:00</pubDate>
+    <description>Waveform, coating density, growth rate, complex parts and cost — when a bipolar power supply is worth it.</description>
+  </item>
+  <item>
+    <title>MAO Coating Uneven or Burning? Check These 5 Power-Side Causes First</title>
+    <link>https://mao.nhpwr.com/en/blog/troubleshooting-uneven-coating/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/en/blog/troubleshooting-uneven-coating/</guid>
+    <pubDate>2026-11-22T08:00:00+08:00</pubDate>
+    <description>Five power-supply related checks before changing your electrolyte: current display, cables, rack, parameters and records.</description>
+  </item>
+</channel>
+</rss>

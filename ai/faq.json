@@ -1,0 +1,143 @@
+{
+  "updated": "2026-12-26",
+  "source": [
+    "https://mao.nhpwr.com/faq/",
+    "https://mao.nhpwr.com/en/faq/"
+  ],
+  "zh": [
+    {
+      "question": "微弧氧化电源功率怎么选？",
+      "answer": "按“成膜面积 × 电流密度 = 峰值电流；工艺电压 × 峰值电流 = 功率”估算，再预留 20%–30% 余量。也可以使用官网的在线选型计算器初步估算，或让工程师按工件图纸复核。"
+    },
+    {
+      "question": "20kW、30kW、50kW、100kW 怎么选？",
+      "answer": "按 10 A/dm²、650V、预留 20% 余量估算，四款机型分别适合约 1.5、2.5、4.0、8.0 dm² 以内的单挂面积。实际要结合材质、膜厚目标与电流密度确定。"
+    },
+    {
+      "question": "实验室微弧氧化电源用多大功率？",
+      "answer": "常规试片 0.5–2 dm²，20kW（0–20A）可覆盖约 1.5 dm² 以内；如果一挂多片或想留扩展余量，建议直接选 30kW。"
+    },
+    {
+      "question": "选双极性还是单极性？",
+      "answer": "常规简单铝件、工艺稳定单一，可先用单极性标准机型控制预算；复杂结构件、镁合金、钛合金、对致密性与一致性要求高，建议选双极性并做对比打样。"
+    },
+    {
+      "question": "可以按工件帮我算选型吗？",
+      "answer": "可以。请提供材质牌号、单件尺寸或图纸、挂具数量、目标膜厚与节拍，工程师通常 1 个工作日内给出配置建议。"
+    },
+    {
+      "question": "微弧氧化和阳极氧化有什么区别？",
+      "answer": "微弧氧化工作电压约 350–750V，是阳极氧化的几十倍，膜层为原位生长的陶瓷层，硬度、耐蚀与绝缘更好，还能处理镁合金、钛合金；普通阳极氧化颜色更丰富、成本更低。"
+    },
+    {
+      "question": "为什么微弧氧化电源需要 0–750V 宽范围？",
+      "answer": "微弧氧化起弧与生长过程槽压不断升高，不同材质与膜厚目标所需电压也不同；宽范围输出可留足电压余量，避免“电压到顶”导致工艺受限。"
+    },
+    {
+      "question": "频率、占空比、正负脉冲比怎么调？",
+      "answer": "先固定常用频率与占空比，观察火花与膜层；再小步调整。频率升高组织更细密但效率下降；占空比提高会增加平均功率与温升；负脉冲占比增加有利致密化与抑烧蚀，但可能降低速率。"
+    },
+    {
+      "question": "恒压、恒流、恒功率三种模式怎么用？",
+      "answer": "起弧阶段用恒流限幅避免电流冲击；膜层稳定生长后可用恒压或恒流；当功率接近额定上限时由恒功率接管，防止过载。"
+    },
+    {
+      "question": "镁合金起弧难、易烧蚀怎么办？",
+      "answer": "从 5–8 A/dm² 低电流起步、软启动 1s、分段升压；控制槽液温度在 15–30℃；必要时使用双极性负脉冲（正负比 1:1–3:1）抑制尖角烧蚀。"
+    },
+    {
+      "question": "微弧氧化膜层不均匀、局部烧蚀怎么排查？",
+      "answer": "先核对电源输出电流与显示是否一致，再查输出电缆、挂具接触电阻与工件间距；随后核对电流密度、频率/占空比与槽温；最后查看保护与历史曲线。具体可参考技术文章《先从电源排查这 5 点》。"
+    },
+    {
+      "question": "微弧氧化可以处理哪些材质？",
+      "answer": "最常见的是铝合金、镁合金与钛合金；锆、钽、铌等阀金属也可评估。不同材质的工艺窗口差异大，建议先寄样打样。"
+    },
+    {
+      "question": "微弧氧化电源多少钱一套？",
+      "answer": "价格取决于功率、电压/电流范围、单/双极性、控制与通讯、冷却方式、保护配置、成套范围与服务等 8 个因素。提供工况后，我们会在 1 个工作日内给出配置建议与分项报价。"
+    },
+    {
+      "question": "报价包含哪些内容？",
+      "answer": "标准报价通常含电源主机、随机文件与出厂检验；槽体、冷却、电缆、安装调试、培训、运费与备件是否包含，以配置清单与技术协议为准。"
+    },
+    {
+      "question": "交期一般多久？",
+      "answer": "标准机型与非标定制的交期不同，取决于功率、配置与器件货期；我们会在技术协议中明确图纸评审、出厂测试与发货节点。"
+    },
+    {
+      "question": "可以先免费打样吗？",
+      "answer": "可以。寄送 2–3 件典型工件，我们按材质与目标安排打样并反馈膜层情况与推荐配置；具体寄样要求请查看“免费打样”页面或联系销售。"
+    },
+    {
+      "question": "支持出口与英文沟通吗？",
+      "answer": "支持英文资料与英文沟通，官网设有英文版；出口目的地所需的电压、频率、标识与合规文件可在询价时说明，我们按项目评估。"
+    },
+    {
+      "question": "整机质保多久？",
+      "answer": "标准机型整机质保 12 个月（非人为损坏，具体以合同约定为准）；质保期内提供远程技术支持与必要的现场服务。"
+    },
+    {
+      "question": "安装调试和培训由你们负责吗？",
+      "answer": "可以选择远程指导，也可以选择现场安装调试与操作培训；范围与费用在合同中明确。成套设备通常包含安装调试与培训。"
+    },
+    {
+      "question": "日常使用需要注意什么？",
+      "answer": "保持进风/冷却水畅通、定期清洁滤网、检查输出电缆与挂具接触、关注槽液温度与液位；长期停机后重新启用前建议做绝缘检查。详见资料下载中的点检表。"
+    },
+    {
+      "question": "设备出现报警怎么办？",
+      "answer": "先记录报警代码与运行曲线，检查急停、进风/冷却水、输出端是否短路或接触不良；无法排除时请勿自行拆机，致电 0531-68684888 或添加微信 187 6644 6695，我们会远程判断并安排处理。"
+    }
+  ],
+  "en": [
+    {
+      "question": "How do I choose the power of a micro-arc oxidation power supply?",
+      "answer": "Estimate peak current = coating area × current density, power = process voltage × peak current, then add 20–30% margin. Use the online calculator or ask our engineers to verify with your drawings."
+    },
+    {
+      "question": "How do I choose among 20, 30, 50 and 100 kW?",
+      "answer": "At 10 A/dm², 650 V and 20% margin, they cover roughly 1.5, 2.5, 4.0 and 8.0 dm² per rack. Actual choice depends on material, thickness target and current density."
+    },
+    {
+      "question": "Bipolar or unipolar?",
+      "answer": "Unipolar suits standard aluminium parts with a stable process and tighter budget; bipolar is recommended for complex parts, magnesium, titanium and high densification requirements."
+    },
+    {
+      "question": "What is the difference between MAO and anodizing?",
+      "answer": "MAO operates at about 350–750 V, tens of times higher than anodizing, and grows an in-situ ceramic layer with higher hardness, corrosion resistance and insulation; anodizing offers richer colours and lower cost."
+    },
+    {
+      "question": "Why does the power supply need 0–750 V?",
+      "answer": "Tank voltage rises during ignition and growth, and different materials and thickness targets need different voltages; a wide range leaves headroom for the process."
+    },
+    {
+      "question": "How do I tune frequency, duty cycle and bipolar ratio?",
+      "answer": "Fix a common frequency and duty cycle first, observe sparks and coating, then adjust in small steps. Higher frequency refines structure but lowers efficiency; more negative pulse improves density and suppresses burning but may lower growth rate."
+    },
+    {
+      "question": "Magnesium parts burn easily — what should I do?",
+      "answer": "Start at low current (5–8 A/dm²), soft start 1 s, staged voltage rise, control bath temperature at 15–30 °C, and use bipolar negative pulses (1:1–3:1) if needed."
+    },
+    {
+      "question": "What does a micro-arc oxidation power supply cost?",
+      "answer": "Price depends on power, voltage/current range, unipolar or bipolar, control, cooling, protection, scope and service. Send your process details for an itemised quotation within one business day."
+    },
+    {
+      "question": "Can you sample our parts first?",
+      "answer": "Yes, sampling is free for typical parts. Send 2–3 parts; we usually feed back in 3–7 working days with coating results and recommended configuration."
+    },
+    {
+      "question": "What is the warranty?",
+      "answer": "Standard models carry a 12-month warranty for non-human damage, subject to contract terms; remote support and on-site service are available."
+    },
+    {
+      "question": "Do you support export and English communication?",
+      "answer": "Yes. We provide English documents and communication; voltage, frequency, labelling and compliance requirements for destination markets are evaluated per project."
+    },
+    {
+      "question": "Can you integrate with our existing tank?",
+      "answer": "Yes. We review your tank, cathode arrangement, cooling and cabling, and propose a retrofit scope or a new cell."
+    }
+  ]
+}

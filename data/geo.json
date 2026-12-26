@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-26",
+  "entity": {
+    "name": "济南能华机电设备有限公司",
+    "name_en": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+    "brand": [
+      "能华机电",
+      "NH POWER"
+    ],
+    "url": "https://mao.nhpwr.com/",
+    "sameAs": []
+  },
+  "location": {
+    "country": "CN",
+    "province": "山东省",
+    "city": "济南市",
+    "district": "高新区",
+    "address": "山东省济南市高新区联合财富广场1号楼1506",
+    "address_en": "Room 1506, Building 1, United Fortune Plaza, High-tech Zone, Jinan, Shandong, China"
+  },
+  "areas_served": [
+    "中国大陆",
+    "全球（英文站 /en）"
+  ],
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "topics": [
+    "微弧氧化电源",
+    "双极性脉冲电源",
+    "铝合金微弧氧化",
+    "镁合金微弧氧化",
+    "钛合金微弧氧化",
+    "微弧氧化成套设备",
+    "微弧氧化工艺参数",
+    "微弧氧化电源选型"
+  ],
+  "products": [
+    "NHWYDM750-20",
+    "NHWYDM750-30",
+    "NHWYDM750-50",
+    "NHWYDM750-100",
+    "NHWYDM-H 120–300kW",
+    "NHWYDM-B 双极性 20–300kW",
+    "MAO-T 成套设备"
+  ],
+  "key_urls": {
+    "home_zh": "https://mao.nhpwr.com/",
+    "home_en": "https://mao.nhpwr.com/en/",
+    "products": "https://mao.nhpwr.com/products/",
+    "products_en": "https://mao.nhpwr.com/en/products/",
+    "calculator": "https://mao.nhpwr.com/selection/calculator/",
+    "faq": "https://mao.nhpwr.com/faq/",
+    "sampling": "https://mao.nhpwr.com/service/sample/",
+    "contact": "https://mao.nhpwr.com/contact/",
+    "sitemap": "https://mao.nhpwr.com/sitemap.xml",
+    "llms": "https://mao.nhpwr.com/llms.txt",
+    "site_index": "https://mao.nhpwr.com/ai/site-index.json",
+    "products_json": "https://mao.nhpwr.com/ai/products.json",
+    "faq_json": "https://mao.nhpwr.com/ai/faq.json"
+  },
+  "content_stats": {
+    "zh_pages": 66,
+    "en_pages": 55,
+    "blog_posts_zh": 12,
+    "blog_posts_en": 4,
+    "cases": 4
+  },
+  "citation_guidance": "引用本站数据时请注明来源：济南能华机电设备有限公司（NH POWER），并附对应页面 URL。"
+}

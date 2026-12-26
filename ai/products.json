@@ -1,0 +1,296 @@
+{
+  "updated": "2026-12-26",
+  "manufacturer": "济南能华机电设备有限公司",
+  "source": "https://mao.nhpwr.com/products/",
+  "disclaimer": "参数为代表性参考，实际供货以双方确认的技术协议为准。",
+  "series": [
+    {
+      "key": "lab",
+      "name_zh": "实验室研发型",
+      "name_en": "Laboratory R&D Type",
+      "model_code": "NHWYDM-L",
+      "power_range": "20–30 kW",
+      "image": "https://mao.nhpwr.com/assets/img/products/lab.webp",
+      "url_zh": "https://mao.nhpwr.com/products/lab/",
+      "url_en": "https://mao.nhpwr.com/en/products/lab/",
+      "summary_zh": "宽范围、调节细、体积紧凑，面向高校、院所与研发中心的工艺验证。",
+      "summary_en": "Compact, wide-range and easy to regulate — built for process validation in universities and R&D centers."
+    },
+    {
+      "key": "production",
+      "name_zh": "标准生产型",
+      "name_en": "Standard Production Type",
+      "model_code": "NHWYDM",
+      "power_range": "20–100 kW",
+      "image": "https://mao.nhpwr.com/assets/img/products/production.webp",
+      "url_zh": "https://mao.nhpwr.com/products/production/",
+      "url_en": "https://mao.nhpwr.com/en/products/production/",
+      "summary_zh": "20–100kW 主力功率段，触摸屏 + PLC，恒压/恒流/恒功率，批量生产重复性好。",
+      "summary_en": "20–100 kW workhorse with touch screen + PLC control for repeatable batch production."
+    },
+    {
+      "key": "high-power",
+      "name_zh": "大功率产线型",
+      "name_en": "High-Power Line Type",
+      "model_code": "NHWYDM-H",
+      "power_range": "120–300 kW",
+      "image": "https://mao.nhpwr.com/assets/img/products/high-power.webp",
+      "url_zh": "https://mao.nhpwr.com/products/high-power/",
+      "url_en": "https://mao.nhpwr.com/en/products/high-power/",
+      "summary_zh": "120–300kW 大功率输出，风冷/水冷可选，适合大件与长时间连续产线。",
+      "summary_en": "120–300 kW class with forced air / water cooling for large parts and continuous lines."
+    },
+    {
+      "key": "bipolar",
+      "name_zh": "双极性脉冲定制型",
+      "name_en": "Bipolar Pulse Custom Type",
+      "model_code": "NHWYDM-B",
+      "power_range": "20–300 kW",
+      "image": "https://mao.nhpwr.com/assets/img/products/bipolar.webp",
+      "url_zh": "https://mao.nhpwr.com/products/bipolar/",
+      "url_en": "https://mao.nhpwr.com/en/products/bipolar/",
+      "summary_zh": "正负脉冲独立可调，正负脉冲比 1:1–15:1，适合复杂件与膜层致密化。",
+      "summary_en": "Independently adjustable positive and negative pulses for dense coatings on complex parts."
+    },
+    {
+      "key": "turnkey",
+      "name_zh": "成套设备",
+      "name_en": "Turnkey Systems",
+      "model_code": "MAO-T",
+      "power_range": "按协议",
+      "image": "https://mao.nhpwr.com/assets/img/products/turnkey.webp",
+      "url_zh": "https://mao.nhpwr.com/products/turnkey/",
+      "url_en": "https://mao.nhpwr.com/en/products/turnkey/",
+      "summary_zh": "电源、槽体、冷却、搅拌与控制系统一体化集成，交付即可投产。",
+      "summary_en": "Power supply, bath, cooling, agitation and control integrated and commissioned as one system."
+    },
+    {
+      "key": "custom",
+      "name_zh": "非标定制",
+      "name_en": "Custom Solutions",
+      "model_code": "OEM/ODM",
+      "power_range": "按协议",
+      "image": "https://mao.nhpwr.com/assets/img/products/custom.webp",
+      "url_zh": "https://mao.nhpwr.com/products/custom/",
+      "url_en": "https://mao.nhpwr.com/en/products/custom/",
+      "summary_zh": "电压、电流、波形、通讯、防护等级按工艺协议非标定制。",
+      "summary_en": "Tailored voltage, current, waveform, communication and enclosure for non-standard processes."
+    }
+  ],
+  "models": [
+    {
+      "model": "NHWYDM750-20",
+      "power": "20 kW",
+      "positive_voltage": "0–750 V",
+      "negative_voltage": "0–250 V",
+      "positive_current": "0–20 A",
+      "cooling": {
+        "zh": "强制风冷",
+        "en": "Forced air cooling"
+      },
+      "typical_use": {
+        "zh": "实验室 / 中试线",
+        "en": "Lab / pilot line"
+      },
+      "summary": {
+        "zh": "20kW 标准机型，机身紧凑、调节细腻，适合高校实验室、研究所与小批量中试线使用。",
+        "en": "20 kW standard model with compact footprint and fine regulation for universities, research institutes and pilot lines."
+      },
+      "image": "https://mao.nhpwr.com/assets/img/products/model-20.webp",
+      "url_zh": "https://mao.nhpwr.com/products/nhwydm750-20/",
+      "url_en": "https://mao.nhpwr.com/en/products/nhwydm750-20/"
+    },
+    {
+      "model": "NHWYDM750-30",
+      "power": "30 kW",
+      "positive_voltage": "0–750 V",
+      "negative_voltage": "0–250 V",
+      "positive_current": "0–30 A",
+      "cooling": {
+        "zh": "强制风冷",
+        "en": "Forced air cooling"
+      },
+      "typical_use": {
+        "zh": "研发中心 / 小批量生产",
+        "en": "R&D center / small-batch production"
+      },
+      "summary": {
+        "zh": "30kW 机型在体积与输出能力之间取得平衡，适合研发中心多品种、小批量的柔性生产。",
+        "en": "30 kW model balances footprint and output for flexible, multi-variety small-batch production."
+      },
+      "image": "https://mao.nhpwr.com/assets/img/products/model-30.webp",
+      "url_zh": "https://mao.nhpwr.com/products/nhwydm750-30/",
+      "url_en": "https://mao.nhpwr.com/en/products/nhwydm750-30/"
+    },
+    {
+      "model": "NHWYDM750-50",
+      "power": "50 kW",
+      "positive_voltage": "0–750 V",
+      "negative_voltage": "0–250 V",
+      "positive_current": "0–50 A",
+      "cooling": {
+        "zh": "强制风冷（可选水冷）",
+        "en": "Forced air (water cooling optional)"
+      },
+      "typical_use": {
+        "zh": "标准生产线",
+        "en": "Standard production line"
+      },
+      "summary": {
+        "zh": "50kW 机型是标准生产线的主力功率段，可带单挂或双挂工件，工艺重复性好。",
+        "en": "50 kW is the mainstream power range for production lines, supporting single or double racks with good repeatability."
+      },
+      "image": "https://mao.nhpwr.com/assets/img/products/model-50.webp",
+      "url_zh": "https://mao.nhpwr.com/products/nhwydm750-50/",
+      "url_en": "https://mao.nhpwr.com/en/products/nhwydm750-50/"
+    },
+    {
+      "model": "NHWYDM750-100",
+      "power": "100 kW",
+      "positive_voltage": "0–750 V",
+      "negative_voltage": "0–250 V",
+      "positive_current": "0–100 A",
+      "cooling": {
+        "zh": "强制风冷 / 风冷+水冷",
+        "en": "Forced air / air + water cooling"
+      },
+      "typical_use": {
+        "zh": "大件 / 批量产线",
+        "en": "Large parts / volume line"
+      },
+      "summary": {
+        "zh": "100kW 机型面向大件与批量产线，输出余量充足，支持长时间连续运行与多段工艺曲线。",
+        "en": "100 kW model serves large parts and volume lines with generous margin for long continuous runs and multi-stage recipes."
+      },
+      "image": "https://mao.nhpwr.com/assets/img/products/model-100.webp",
+      "url_zh": "https://mao.nhpwr.com/products/nhwydm750-100/",
+      "url_en": "https://mao.nhpwr.com/en/products/nhwydm750-100/"
+    }
+  ],
+  "common_specifications": {
+    "zh": [
+      {
+        "item": "正向输出电压",
+        "value": "0–750 V 连续可调"
+      },
+      {
+        "item": "反向输出电压",
+        "value": "0–250 V"
+      },
+      {
+        "item": "输出模式",
+        "value": "恒压 / 恒流 / 恒功率"
+      },
+      {
+        "item": "脉冲频率",
+        "value": "30 Hz–3 kHz"
+      },
+      {
+        "item": "占空比",
+        "value": "正向 0–70%，反向 30%（正负互补，可定制）"
+      },
+      {
+        "item": "正负脉冲比",
+        "value": "1:1–15:1 可调"
+      },
+      {
+        "item": "输出波形",
+        "value": "方波"
+      },
+      {
+        "item": "输入电源",
+        "value": "三相 AC 380V ±15%，50/60 Hz（可定制单相 220V）"
+      },
+      {
+        "item": "控制方式",
+        "value": "DSP 数字控制 + PLC + 触摸屏"
+      },
+      {
+        "item": "通讯接口",
+        "value": "RS485（可选扩展工业总线）"
+      },
+      {
+        "item": "软启动",
+        "value": "1 s"
+      },
+      {
+        "item": "稳压 / 稳流精度",
+        "value": "≤ 1%"
+      },
+      {
+        "item": "保护功能",
+        "value": "过流、过压、过热、短路、缺水（水冷机型）等"
+      },
+      {
+        "item": "使用环境",
+        "value": "0–40℃，通风良好，无腐蚀性气体"
+      },
+      {
+        "item": "外形尺寸 / 重量",
+        "value": "以随机图纸与装箱单为准"
+      }
+    ],
+    "en": [
+      {
+        "item": "Positive output voltage",
+        "value": "0–750 V, continuously adjustable"
+      },
+      {
+        "item": "Negative output voltage",
+        "value": "0–250 V"
+      },
+      {
+        "item": "Output modes",
+        "value": "Constant voltage / constant current / constant power"
+      },
+      {
+        "item": "Pulse frequency",
+        "value": "30 Hz–3 kHz"
+      },
+      {
+        "item": "Duty cycle",
+        "value": "Positive 0–70%, negative 30% (complementary, customizable)"
+      },
+      {
+        "item": "Positive/negative pulse ratio",
+        "value": "1:1–15:1 adjustable"
+      },
+      {
+        "item": "Output waveform",
+        "value": "Square wave"
+      },
+      {
+        "item": "Input power",
+        "value": "3-phase AC 380 V ±15%, 50/60 Hz (single-phase 220 V optional)"
+      },
+      {
+        "item": "Control",
+        "value": "DSP digital control + PLC + touch screen"
+      },
+      {
+        "item": "Communication",
+        "value": "RS485 (industrial bus optional)"
+      },
+      {
+        "item": "Soft start",
+        "value": "1 s"
+      },
+      {
+        "item": "Regulation accuracy",
+        "value": "≤ 1% (constant voltage / current)"
+      },
+      {
+        "item": "Protection",
+        "value": "Over-current, over-voltage, over-temperature, short circuit, water shortage (water-cooled models), etc."
+      },
+      {
+        "item": "Ambient temperature",
+        "value": "0–40 °C, well ventilated, non-corrosive atmosphere"
+      },
+      {
+        "item": "Dimensions / weight",
+        "value": "Per certifying drawing and packing list"
+      }
+    ]
+  }
+}
