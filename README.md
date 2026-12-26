@@ -88,8 +88,10 @@ bash cloud_deploy.sh        # 生成 dist 并推送到 Cloudflare Pages
 
 链路：`_build/queue/<北京时间日期>.json`（10 篇待发稿）→ `_build/daily_publish.py --date <日期>` 校验并追加到 `_build/posts_extra.json` → `build.py` 重建全站（含 sitemap / rss / llms / ai 索引）→ `_build/cloud_deploy.sh` 部署 Cloudflare Pages → `git commit && push` 回 GitHub → 设置环境变量 `INDEXNOW_KEY` 时同步 POST 到 api.indexnow.org 即时推送新文章 URL 与首页、/blog/、rss.xml、sitemap.xml。
 
-- 一键执行：`bash _build/daily_run.sh [YYYY-MM-DD]`（默认取北京时间当天；队列不存在则安全退出、不提交不部署）。
-- 定时：由豆包定时任务每天 08:00（北京时间）触发「生成 10 篇稿件写入队列 → 执行 daily_run.sh」；云主机内无 cron 守护进程，因此不依赖系统 crontab。
+- **服务器端自动撰稿**：`_build/daily_gen.py` 每天按日期自动生成 10 篇不同选题（10 种体裁 × 16 种工件材质/功率场景 × 轮换副题 + 10 条工程师提示，标题含当篇关键词、首段必现关键词），写入 `_build/queue/<日期>.json`，无需人工供稿。
+- 一键执行：`bash _build/auto_daily.sh [YYYY-MM-DD]`（先撰稿，再 `daily_run.sh`：重建 → 部署 Cloudflare Pages → 回推 GitHub → IndexNow；日志在 `_build/logs/daily.log`；已发日期不会重复生成）。
+- 定时：云主机 crontab（`CRON_TZ=Asia/Shanghai`）每天 **08:15** 执行 `auto_daily.sh`；cron 服务已启动，查看日志 `_build/logs/daily.log` 与 `_build/logs/cron.log`。
+- 首发：2026-12-27 已自动生成并发布 10 篇（全站 66 中文 + 55 英文 = 131 页，博客 22 篇）。
 - 队列文件格式：JSON 数组，每篇 10 个对象：
 
 ```json
