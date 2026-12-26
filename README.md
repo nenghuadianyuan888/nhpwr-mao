@@ -28,10 +28,11 @@ nh-mao-site/
 │   ├─ zh_home.py zh_products.py zh_apps.py zh_tech.py zh_service.py zh_company.py zh_blog*.py
 │   ├─ en_pages.py           英文站全部页面
 │   ├─ daily_publish.py      每日自动发布（队列 → 写入 → 重建 → IndexNow）
+│   ├─ cloud_deploy.sh       dist → Cloudflare Pages（wrangler）
+│   ├─ daily_run.sh          每日一键：发布文章 + 部署 + 推送 GitHub
 │   ├─ queue/                待发文章队列（每天一个 YYYY-MM-DD.json）
 │   ├─ make_pdfs.py          重新生成 3 份 PDF（chromium headless）
 │   └─ shoot.py              视觉 QA 截图（Playwright）
-├─ .github/workflows/daily-publish.yml   每天北京时间 08:10 自动发布
 ├─ .nojekyll                 GitHub Pages 关闭 Jekyll 处理
 └─ robots.txt sitemap.xml rss.xml llms.txt llms-full.txt 404.html
 ```
@@ -65,24 +66,31 @@ cd _build && python3 build.py
 2. **ICP 备案号**：`_build/templates.py` → `render_footer` 里的 `icp` 变量，当前为「鲁ICP备：上线前填写」占位。
 3. **IndexNow 密钥**（开启实时推送）：Workflow 仓库变量 `INDEXNOW_KEY`（如 `nhmao20261226key`），并在站点根目录放同名文件 `<key>.txt`（内容即 key 本身），同时设置 `SITE_HOST`、`BASE_URL`。
 
-## 4. 部署（GitHub Pages + 西部数码二级域名）
+## 4. 部署状态（已上线）
 
-1. 在 GitHub 新建仓库（建议 `nh-mao-site`，公开仓库才能用免费 Pages），把本目录全部文件推到 `main` 分支。
-2. 仓库 **Settings → Pages**：Source 选 `Deploy from a branch`，分支 `main` / `/ (root)`，保存。
-3. **Settings → Pages → Custom domain** 填 `mao.nhpwr.com`（或你定的前缀），勾选 Enforce HTTPS。
-4. 西部数码（nhpwr.com 的 DNS 管理）添加记录：类型 `CNAME`，主机记录 `mao`，记录值 `<github用户名>.github.io`，TTL 默认。等待生效后 GitHub 会自动签发 HTTPS 证书。
-5. 验证：`https://mao.nhpwr.com/`、`/en/`、`/sitemap.xml`、`/llms.txt`、`/robots.txt` 均可访问；`404.html` 自动生效。
-6. 搜索引擎 / AI 平台提交：Google Search Console、Bing Webmaster（导入 GSC 即可）、百度搜索资源平台、头条/360 站长平台提交 `sitemap.xml`；IndexNow 由每日工作流自动推送。
+- **代码仓库**：https://github.com/nenghuadianyuan888/nhpwr-mao （公开，main 分支；源码在根目录 + `_build/` 生成器）
+- **线上托管**：Cloudflare Pages 项目 `nhpwr-mao`（产物目录 `dist/`，由 `_build/cloud_deploy.sh` 通过 wrangler 直传）
+- **正式域名**：https://mao.nhpwr.com （Cloudflare DNS：`mao` CNAME → `nhpwr-mao.pages.dev`，橙云代理；Pages 自定义域名状态 active，HTTPS 自动签发）
+- 西部数码侧：`nhpwr.com` 的权威 DNS 已托管在 Cloudflare（dara/robert.ns.cloudflare.com），子域名记录在 Cloudflare 管理；主站 `nhpwr.com / www` 仍指向西部数码虚拟主机，互不影响。
 
-> 注：如仓库放子目录（如 `docs/`），Pages 目录相应选择，并同步调整脚本路径。
+重新部署：
+
+```bash
+cd /home/user/Doubao/chats/38462081325346562/nh-mao-site/_build
+python3 build.py            # 重建（改了文案/模板后）
+bash cloud_deploy.sh        # 生成 dist 并推送到 Cloudflare Pages
+# 凭证从本机外部文件读取（不写入仓库）：CF_TOKEN_FILE 默认指向 sitefarm/state/cf.json
+```
+
+> 说明：最初尝试 GitHub Pages（`.github/workflows/deploy.yml`），但新建个人仓库的 `GITHUB_TOKEN` 无权限创建 Pages 站点（403 Resource not accessible by integration），需仓库管理员在网页 Settings→Pages 手动开通；为免去人工操作并让每日自动发布可全自动闭环，托管改为同账号已在用的 Cloudflare Pages（与 `pulse.nhpwr.com` 同一方案），GitHub 作为代码源与版本库。`nhpwr.com` 未备案不影响香港/海外加速；**页脚 ICP 备案号仍为占位「鲁ICP备：上线前填写」**，拿到编号后改 `_build/templates.py` 的 `icp` 并重建部署。
 
 ## 5. 每日自动发 10 篇文章 + 数据提交
 
-链路：`_build/queue/<日期>.json`（10 篇待发稿）→ `daily_publish.py` 校验并追加到 `_build/posts_extra.json` → `build.py` 重建全站（含 sitemap / rss / llms / ai 索引）→ `git commit && push` → GitHub Pages 生效 → IndexNow 即时推送新文章 URL 与首页、/blog/、rss.xml、sitemap.xml。
+链路：`_build/queue/<北京时间日期>.json`（10 篇待发稿）→ `_build/daily_publish.py --date <日期>` 校验并追加到 `_build/posts_extra.json` → `build.py` 重建全站（含 sitemap / rss / llms / ai 索引）→ `_build/cloud_deploy.sh` 部署 Cloudflare Pages → `git commit && push` 回 GitHub → 设置环境变量 `INDEXNOW_KEY` 时同步 POST 到 api.indexnow.org 即时推送新文章 URL 与首页、/blog/、rss.xml、sitemap.xml。
 
-- 定时：`.github/workflows/daily-publish.yml`，`cron: '10 0 * * *'`（北京时间 08:10），也支持 Actions 页面手动 `Run workflow` 并指定队列日期。
-- 仓库变量（Settings → Secrets and variables → Actions → Variables）：`INDEXNOW_KEY`、`SITE_HOST`（如 `mao.nhpwr.com`）、`BASE_URL`（如 `https://mao.nhpwr.com`）。
-- 队列文件格式：JSON 数组，每篇 10 个对象，字段示例：
+- 一键执行：`bash _build/daily_run.sh [YYYY-MM-DD]`（默认取北京时间当天；队列不存在则安全退出、不提交不部署）。
+- 定时：由豆包定时任务每天 08:00（北京时间）触发「生成 10 篇稿件写入队列 → 执行 daily_run.sh」；云主机内无 cron 守护进程，因此不依赖系统 crontab。
+- 队列文件格式：JSON 数组，每篇 10 个对象：
 
 ```json
 [
@@ -98,13 +106,8 @@ cd _build && python3 build.py
 ]
 ```
 
-  - `cat_key` 四选一：`selection` 选型指南 / `process` 工艺技术 / `app` 应用知识 / `ops` 运维排查；`body` 为 HTML 片段（支持 `h2/h3/p/ul/ol/table/strong/blockquote`）；其余字段（`rel`、`crumb`、`seo_title`、`read`、`product`、`related`）缺省自动补齐。
-  - 队列为空或文件不存在时脚本安全退出（输出 `PUBLISHED=`，不产生提交）。
-  - 本地手动发布/演练：`cd _build && python3 daily_publish.py --date 2026-12-27 --dry-run`；正式发：去掉 `--dry-run`。
-- **文章供给方式（二选一）**：
-  - A. 在云主机 cron 每日提前生成 10 篇写入 `_build/queue/<次日>.json` 并 push（可在云主机侧复用大模型生成，控重口径同站群：标题含关键词、首段出现关键词、4-gram Jaccard 控重）；
-  - B. 由豆包定时任务每天把 10 篇成稿写入我本机仓库的 `_build/queue/` 后推送。
-- 已用一篇测试稿跑通全链路（队列→写入→构建 122 页→回滚恢复 121 页），并清理了测试产物。
+  - `cat_key` 四选一：`selection` 选型指南 / `process` 工艺技术 / `app` 应用知识 / `ops` 运维排查；`body` 为 HTML 片段；其余字段自动补齐。
+  - 已用一篇测试稿跑通「队列→写入→构建 122 页→回滚」全链路并清理测试产物。
 
 ## 6. 已完成的可视化/功能验证
 
