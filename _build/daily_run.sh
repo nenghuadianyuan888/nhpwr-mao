@@ -6,12 +6,12 @@ HERE="$(cd "$(dirname "$0")" && pwd)"; ROOT="$(dirname "$HERE")"
 cd "$ROOT"
 DATE="${1:-$(TZ=Asia/Shanghai date +%F)}"
 [ -z "${INDEXNOW_KEY:-}" ] && [ -f "$HOME/.config/nhpwr/indexnow_mao.key" ] && INDEXNOW_KEY="$(cat "$HOME/.config/nhpwr/indexnow_mao.key")"
-git pull -q --rebase origin main || true
+git fetch -q origin main && git merge -q --ff-only origin/main || true
 OUT="$(python3 _build/daily_publish.py --date "$DATE" 2>&1)"; echo "$OUT"
 URLS="$(printf '%s\n' "$OUT" | grep '^PUBLISHED=' | head -1 | cut -d= -f2-)"
 if [ -z "$URLS" ]; then echo "[daily] 今日无新文章，结束"; exit 0; fi
 # IndexNow 即时推送（密钥文件位于站点根 <key>.txt）
-if [ -n "${INDEXNOW_KEY:-}" ]; then SITE_HOST="mao.nhpwr.com" BASE_URL="https://mao.nhpwr.com" python3 - "$URLS" <<'PY' || true
+if [ -n "${INDEXNOW_KEY:-}" ]; then export INDEXNOW_KEY SITE_HOST="mao.nhpwr.com" BASE_URL="https://mao.nhpwr.com"; python3 - "$URLS" <<'PY' || true
 import os,sys,json,urllib.request
 urls=sys.argv[1].split()
 key=os.environ['INDEXNOW_KEY']; host='mao.nhpwr.com'
