@@ -5,6 +5,7 @@ set -uo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; ROOT="$(dirname "$HERE")"
 cd "$ROOT"
 DATE="${1:-$(TZ=Asia/Shanghai date +%F)}"
+[ -z "${INDEXNOW_KEY:-}" ] && [ -f "$HOME/.config/nhpwr/indexnow_mao.key" ] && INDEXNOW_KEY="$(cat "$HOME/.config/nhpwr/indexnow_mao.key")"
 git pull -q --rebase origin main || true
 OUT="$(python3 _build/daily_publish.py --date "$DATE" 2>&1)"; echo "$OUT"
 URLS="$(printf '%s\n' "$OUT" | grep '^PUBLISHED=' | head -1 | cut -d= -f2-)"
