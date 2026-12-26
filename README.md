@@ -70,7 +70,7 @@ cd _build && python3 build.py
 
 - **代码仓库**：https://github.com/nenghuadianyuan888/nhpwr-mao （公开，main 分支；根目录为源码与站点文件，`_build/` 为生成器）
 - **线上托管**：**GitHub Pages**，发布分支 `gh-pages`（由 GitHub Actions 每次自动推送构建产物 dist + CNAME + .nojekyll）；正式域名 **https://mao.nhpwr.com**
-- **域名解析**：Cloudflare DNS（`nhpwr.com` 的权威 DNS）：`mao` CNAME → `nenghuadianyuan888.github.io`，未开代理（灰云）。HTTPS 证书由 GitHub Pages 自动签发。
+- **域名解析**：Cloudflare DNS（`nhpwr.com` 的权威 DNS）：`mao` CNAME → `nenghuadianyuan888.github.io`，开启代理（橙云，SSL/TLS 模式 Full）。GitHub Pages 已为自定义域名签发有效证书（直连源站 HTTPS 200），Cloudflare 边缘同样以 HTTPS 对外提供服务。
 - **不再依赖任何本机 / 云主机 / 豆包定时**：云主机 crontab 已清空，Cloudflare Pages 项目 `nhpwr-mao` 仅作历史备份，不再接收发布。
 - 手动改稿后发布：直接 `git push origin main` 即可，工作流会自动重建并推 gh-pages。
 
