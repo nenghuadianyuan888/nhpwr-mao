@@ -3,6 +3,7 @@
 # 用法：bash auto_daily.sh [YYYY-MM-DD]（默认北京时间今天）；可重复执行，已发布过的日期不会重复生成
 set -uo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
+export PATH="/home/user/.npm-global/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
 DATE="${1:-$(TZ=Asia/Shanghai date +%F)}"
 LOG="$HERE/logs/daily.log"; mkdir -p "$HERE/logs"
 {

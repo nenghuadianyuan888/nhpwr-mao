@@ -4,6 +4,7 @@
 set -uo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; ROOT="$(dirname "$HERE")"
 cd "$ROOT"
+export PATH="/home/user/.npm-global/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
 DATE="${1:-$(TZ=Asia/Shanghai date +%F)}"
 [ -z "${INDEXNOW_KEY:-}" ] && [ -f "$HOME/.config/nhpwr/indexnow_mao.key" ] && INDEXNOW_KEY="$(cat "$HOME/.config/nhpwr/indexnow_mao.key")"
 git fetch -q origin main && git merge -q --ff-only origin/main || true
