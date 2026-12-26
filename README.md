@@ -66,50 +66,26 @@ cd _build && python3 build.py
 2. **ICP 备案号**：`_build/templates.py` → `render_footer` 里的 `icp` 变量，当前为「鲁ICP备：上线前填写」占位。
 3. **IndexNow 密钥**（开启实时推送）：Workflow 仓库变量 `INDEXNOW_KEY`（如 `nhmao20261226key`），并在站点根目录放同名文件 `<key>.txt`（内容即 key 本身），同时设置 `SITE_HOST`、`BASE_URL`。
 
-## 4. 部署状态（已上线）
+## 4. 部署状态（已上线，全部由 GitHub 服务器完成）
 
-- **代码仓库**：https://github.com/nenghuadianyuan888/nhpwr-mao （公开，main 分支；源码在根目录 + `_build/` 生成器）
-- **线上托管**：Cloudflare Pages 项目 `nhpwr-mao`（产物目录 `dist/`，由 `_build/cloud_deploy.sh` 通过 wrangler 直传）
-- **正式域名**：https://mao.nhpwr.com （Cloudflare DNS：`mao` CNAME → `nhpwr-mao.pages.dev`，橙云代理；Pages 自定义域名状态 active，HTTPS 自动签发）
-- 西部数码侧：`nhpwr.com` 的权威 DNS 已托管在 Cloudflare（dara/robert.ns.cloudflare.com），子域名记录在 Cloudflare 管理；主站 `nhpwr.com / www` 仍指向西部数码虚拟主机，互不影响。
+- **代码仓库**：https://github.com/nenghuadianyuan888/nhpwr-mao （公开，main 分支；根目录为源码与站点文件，`_build/` 为生成器）
+- **线上托管**：**GitHub Pages**，发布分支 `gh-pages`（由 GitHub Actions 每次自动推送构建产物 dist + CNAME + .nojekyll）；正式域名 **https://mao.nhpwr.com**
+- **域名解析**：Cloudflare DNS（`nhpwr.com` 的权威 DNS）：`mao` CNAME → `nenghuadianyuan888.github.io`，未开代理（灰云）。HTTPS 证书由 GitHub Pages 自动签发。
+- **不再依赖任何本机 / 云主机 / 豆包定时**：云主机 crontab 已清空，Cloudflare Pages 项目 `nhpwr-mao` 仅作历史备份，不再接收发布。
+- 手动改稿后发布：直接 `git push origin main` 即可，工作流会自动重建并推 gh-pages。
 
-重新部署：
+## 5. 每日自动发 10 篇文章（GitHub Actions 服务器端定时）
 
-```bash
-cd /home/user/Doubao/chats/38462081325346562/nh-mao-site/_build
-python3 build.py            # 重建（改了文案/模板后）
-bash cloud_deploy.sh        # 生成 dist 并推送到 Cloudflare Pages
-# 凭证从本机外部文件读取（不写入仓库）：CF_TOKEN_FILE 默认指向 sitefarm/state/cf.json
-```
+工作流 `.github/workflows/daily-auto.yml`：`schedule: cron '20 0 * * *'`（每天北京时间 08:20，GitHub 托管 runner 执行），步骤：
 
-> 说明：最初尝试 GitHub Pages（`.github/workflows/deploy.yml`），但新建个人仓库的 `GITHUB_TOKEN` 无权限创建 Pages 站点（403 Resource not accessible by integration），需仓库管理员在网页 Settings→Pages 手动开通；为免去人工操作并让每日自动发布可全自动闭环，托管改为同账号已在用的 Cloudflare Pages（与 `pulse.nhpwr.com` 同一方案），GitHub 作为代码源与版本库。`nhpwr.com` 未备案不影响香港/海外加速；**页脚 ICP 备案号仍为占位「鲁ICP备：上线前填写」**，拿到编号后改 `_build/templates.py` 的 `icp` 并重建部署。
+1. `python3 _build/daily_gen.py --date <北京时间今天>`：按日期自动生成 10 篇不重复选题（10 种体裁 × 16 种工件材质/功率场景 × 轮换副题 + 工程师提示；标题含关键词、首段必现关键词），写入 `_build/queue/<日期>.json`；
+2. `python3 _build/daily_publish.py --date <日期>`：追加到 `_build/posts_extra.json`，重建全站（sitemap / rss / llms / ai 索引），并 POST 到 IndexNow 即时推送新文章 URL、首页、/blog/、rss.xml、sitemap.xml；
+3. `git commit && git push`：内容提交回 main（`content(daily): YYYY-MM-DD auto publish`），运行摘要写入 `_build/last_run.json`；
+4. 将构建产物推送到 `gh-pages` 分支，GitHub Pages 自动更新线上。
 
-## 5. 每日自动发 10 篇文章 + 数据提交
-
-链路：`_build/queue/<北京时间日期>.json`（10 篇待发稿）→ `_build/daily_publish.py --date <日期>` 校验并追加到 `_build/posts_extra.json` → `build.py` 重建全站（含 sitemap / rss / llms / ai 索引）→ `_build/cloud_deploy.sh` 部署 Cloudflare Pages → `git commit && push` 回 GitHub → 设置环境变量 `INDEXNOW_KEY` 时同步 POST 到 api.indexnow.org 即时推送新文章 URL 与首页、/blog/、rss.xml、sitemap.xml。
-
-- **服务器端自动撰稿**：`_build/daily_gen.py` 每天按日期自动生成 10 篇不同选题（10 种体裁 × 16 种工件材质/功率场景 × 轮换副题 + 10 条工程师提示，标题含当篇关键词、首段必现关键词），写入 `_build/queue/<日期>.json`，无需人工供稿。
-- 一键执行：`bash _build/auto_daily.sh [YYYY-MM-DD]`（先撰稿，再 `daily_run.sh`：重建 → 部署 Cloudflare Pages → 回推 GitHub → IndexNow；日志在 `_build/logs/daily.log`；已发日期不会重复生成）。
-- 定时：云主机 crontab（`CRON_TZ=Asia/Shanghai`）每天 **08:15** 执行 `auto_daily.sh`；cron 服务已启动，查看日志 `_build/logs/daily.log` 与 `_build/logs/cron.log`。
-- 首发：2026-12-27 已自动生成并发布 10 篇（全站 66 中文 + 55 英文 = 131 页，博客 22 篇）。
-- 队列文件格式：JSON 数组，每篇 10 个对象：
-
-```json
-[
-  {
-    "key": "mao-power-supply-cooling-design",
-    "title": "微弧氧化电源冷却怎么设计？风冷、水冷与槽液温控的配合",
-    "excerpt": "50kW 以上为什么建议上水冷？从发热来源、风冷水冷边界到槽液温控联锁一次讲清。",
-    "cat_key": "process",
-    "keywords": "微弧氧化电源冷却,微弧氧化电源水冷,槽液温控",
-    "cover": "assets/img/products/model-100.webp",
-    "body": "<h2>功率越大，发热越集中</h2><p>……</p>"
-  }
-]
-```
-
-  - `cat_key` 四选一：`selection` 选型指南 / `process` 工艺技术 / `app` 应用知识 / `ops` 运维排查；`body` 为 HTML 片段；其余字段自动补齐。
-  - 已用一篇测试稿跑通「队列→写入→构建 122 页→回滚」全链路并清理测试产物。
+- 手动补发/补跑：在仓库 Actions 页面选择 `Daily auto publish (10 articles)` → Run workflow；或本地 `bash _build/auto_daily.sh [YYYY-MM-DD]`（会同时用 wrangler 发到已停用的 CF Pages，仅作本地工具）。
+- 队列文件格式（如需人工供稿/替换）：JSON 数组，每篇字段 `key`（唯一 slug）、`title`、`excerpt`、`cat_key`（selection/process/app/ops）、`keywords`、`cover`、`body`（HTML 片段），其余字段自动补齐。
+- 首发：2026-12-27 已发布 10 篇，全站 131 页（中文 66 + 英文 55），博客 22 篇；12-28 已预演选题与当日零重复。
 
 ## 6. 已完成的可视化/功能验证
 
