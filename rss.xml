@@ -8,6 +8,76 @@
   <language>zh-CN</language>
   <lastBuildDate>2026-12-26T08:00:00+08:00</lastBuildDate>
   <item>
+    <title>铝散热器微弧氧化电源参数怎么设？25μm 膜层的参考窗口</title>
+    <link>https://mao.nhpwr.com/blog/mao-params-al-radiator-20261227/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-params-al-radiator-20261227/</guid>
+    <pubDate>2026-12-27T08:00:00+08:00</pubDate>
+    <description>把6061 铝合金铝散热器的微弧氧化做稳定，第一步不是反复试槽液，而是把铝散热器微弧氧化电源参数框在一个可复现的窗口里。下面按单挂 4.0 dm²、目标膜厚 25 μm 给出 50kW 机型的参考参数，起槽后按每 5 分…</description>
+  </item>
+  <item>
+    <title>3C 铝外壳厚度不均？微弧氧化电源故障排查先从这 5 点入手</title>
+    <link>https://mao.nhpwr.com/blog/mao-trouble-al-housing-20261227/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-trouble-al-housing-20261227/</guid>
+    <pubDate>2026-12-27T08:00:00+08:00</pubDate>
+    <description>6063 铝合金3C 铝外壳做微弧氧化时出现厚度不均，很多现场第一反应是怀疑槽液或前处理，但按微弧氧化电源故障排查的顺序看，电源侧的原因往往占了六成。下面以 30kW 电源、单挂 1.6 dm²、设定 10 A/dm² …</description>
+  </item>
+  <item>
+    <title>汽车铝轮毂微弧氧化电源选型算例：6.5 dm² 单挂该配多大功率</title>
+    <link>https://mao.nhpwr.com/blog/mao-select-al-wheel-20261227/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-select-al-wheel-20261227/</guid>
+    <pubDate>2026-12-27T08:00:00+08:00</pubDate>
+    <description>做微弧氧化电源选型时，最容易犯的错是只按工件外形尺寸猜功率。以A356 铸造铝合金汽车铝轮毂为例，单挂有效成膜面积 6.5 dm²，电流密度 14 A/dm²，工艺电压 560 V，三步就能算出该配多大。直接推荐 100…</description>
+  </item>
+  <item>
+    <title>压铸铝壳体为什么适合双极性脉冲微弧氧化电源？正负脉冲比与反向电压这样调</title>
+    <link>https://mao.nhpwr.com/blog/mao-bipolar-al-diecast-20261227/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-bipolar-al-diecast-20261227/</guid>
+    <pubDate>2026-12-27T08:00:00+08:00</pubDate>
+    <description>ADC12 压铸铝压铸铝壳体形状复杂、棱角和深孔多，单极性电源只输出正向脉冲，容易在尖角处集中放电。改用双极性脉冲微弧氧化电源后，正负脉冲比可在 1:1–15:1 之间独立调节，下面给出 30kW 双极性机型的调参思路…</description>
+  </item>
+  <item>
+    <title>50kW 微弧氧化电源冷却怎么配？铝型材结构件连续生产的温升账</title>
+    <link>https://mao.nhpwr.com/blog/mao-cooling-al-profile-20261227/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-cooling-al-profile-20261227/</guid>
+    <pubDate>2026-12-27T08:00:00+08:00</pubDate>
+    <description>铝型材结构件要连续走 38 min 一挂、一天十几挂，微弧氧化电源冷却和槽液温控就决定了节拍能不能稳住。以 50kW 电源、单挂 3.2 dm²、占空比 28% 的工况为例，算一算热量从哪里来、该怎么散…</description>
+  </item>
+  <item>
+    <title>航空航天铝锂合金件微弧氧化电源能耗怎么算？单挂 1.2 dm² 的电费与效率账</title>
+    <link>https://mao.nhpwr.com/blog/mao-energy-al-lithium-20261227/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-energy-al-lithium-20261227/</guid>
+    <pubDate>2026-12-27T08:00:00+08:00</pubDate>
+    <description>报价时把电费算清，铝锂合金航空航天铝锂合金件的单件成本才有底。微弧氧化电源能耗取决于工艺功率、占空比与运行时长，下面用 50kW 电源、单挂 1.2 dm²、30 min 一挂的工况算一笔账…</description>
+  </item>
+  <item>
+    <title>7075 承力结构件批量生产的微弧氧化挂具设计：接触点、装挂方式与电流分布</title>
+    <link>https://mao.nhpwr.com/blog/mao-fixture-al-7075-20261227/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-fixture-al-7075-20261227/</guid>
+    <pubDate>2026-12-27T08:00:00+08:00</pubDate>
+    <description>7075 高强铝合金7075 承力结构件上挂做 30kW 线体时，微弧氧化挂具设计往往比电源参数更影响良率。挂不牢、接不匀，再好的电源也只能“有力使不出”。下面结合单挂 1.2 dm²、8 A/dm² 的工况讲清挂具的三…</description>
+  </item>
+  <item>
+    <title>镁合金压铸件微弧氧化槽液温度控制：22℃ 窗口下电源与冷却怎么配合</title>
+    <link>https://mao.nhpwr.com/blog/mao-electrolyte-mg-casting-20261227/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-electrolyte-mg-casting-20261227/</guid>
+    <pubDate>2026-12-27T08:00:00+08:00</pubDate>
+    <description>微弧氧化槽液既是介质也是“散热器”，AZ91D 镁合金镁合金压铸件生产中如果微弧氧化槽液温度控制失守，膜层颜色、厚度甚至电源保护动作都会跟着波动。以下结合 30kW 机型、目标温度 22℃ 的窗口说明如何配合…</description>
+  </item>
+  <item>
+    <title>镁合金笔记本外壳微弧氧化前处理工艺怎么做？决定 12μm 膜层均匀度的第一步</title>
+    <link>https://mao.nhpwr.com/blog/mao-pretreat-mg-notebook-20261227/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-pretreat-mg-notebook-20261227/</guid>
+    <pubDate>2026-12-27T08:00:00+08:00</pubDate>
+    <description>很多AZ31 镁合金镁合金笔记本外壳的膜层缺陷，其实在入槽之前就注定了。微弧氧化前处理工艺做得好不好，直接决定后面的电源参数能不能“照着曲线走”。下面按 20kW 线体的常见流程拆解…</description>
+  </item>
+  <item>
+    <title>汽车镁合金方向盘骨架微弧氧化膜层检测怎么做？膜厚、硬度、耐蚀与外观四查法</title>
+    <link>https://mao.nhpwr.com/blog/mao-inspect-mg-auto-20261227/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-inspect-mg-auto-20261227/</guid>
+    <pubDate>2026-12-27T08:00:00+08:00</pubDate>
+    <description>做完AM60B 镁合金汽车镁合金方向盘骨架的微弧氧化，不能只看“颜色对不对”。微弧氧化膜层检测建议按膜厚、硬度、耐蚀、外观四项逐批记录，以下以目标膜厚 25μm、50kW 批产工况为例说明…</description>
+  </item>
+  <item>
     <title>微弧氧化电源选型指南：从工件面积到功率配置的 5 步法</title>
     <link>https://mao.nhpwr.com/blog/power-selection-5-steps/</link>
     <guid isPermaLink="true">https://mao.nhpwr.com/blog/power-selection-5-steps/</guid>
@@ -43,13 +113,6 @@
     <description>不报笼统的“一口价”，而是拆开 8 个配置因素教你看报价：同样叫 50kW，价格可能差一倍，差别都藏在配置单里。</description>
   </item>
   <item>
-    <title>20kW、30kW、50kW、100kW 微弧氧化电源怎么选？</title>
-    <link>https://mao.nhpwr.com/blog/20kw-30kw-50kw-100kw-how-to-choose/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/20kw-30kw-50kw-100kw-how-to-choose/</guid>
-    <pubDate>2026-12-16T08:00:00+08:00</pubDate>
-    <description>四款标准机型怎么选？一张表看清 20/30/50/100kW 的电流、适用面积与典型场景，再记住“订单面积会涨就选大一档”。</description>
-  </item>
-  <item>
     <title>Micro-Arc Oxidation Explained: Process, Coating and the Role of the Power Supply</title>
     <link>https://mao.nhpwr.com/en/blog/mao-process-and-power-supply/</link>
     <guid isPermaLink="true">https://mao.nhpwr.com/en/blog/mao-process-and-power-supply/</guid>
@@ -57,53 +120,11 @@
     <description>What MAO is, the four stages of coating growth, the coating structure and why a high-voltage pulsed power supply is essential.</description>
   </item>
   <item>
-    <title>微弧氧化是什么？原理、四个阶段与陶瓷膜生长过程</title>
-    <link>https://mao.nhpwr.com/blog/what-is-micro-arc-oxidation/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/what-is-micro-arc-oxidation/</guid>
-    <pubDate>2026-12-14T08:00:00+08:00</pubDate>
-    <description>微弧氧化不是“镀一层”，而是在铝、镁、钛表面原位“长”出一层陶瓷膜。理解起弧、生长、致密与熄弧四个阶段，才能把电源参数调到位。</description>
-  </item>
-  <item>
-    <title>微弧氧化和阳极氧化、硬质氧化有什么区别？</title>
-    <link>https://mao.nhpwr.com/blog/mao-vs-anodizing/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-vs-anodizing/</guid>
-    <pubDate>2026-12-12T08:00:00+08:00</pubDate>
-    <description>普通阳极氧化擅长着色与外观，硬质氧化主打高硬度，微弧氧化则把“陶瓷层”长在铝镁钛里。三者不是谁替代谁，而是按场景选。</description>
-  </item>
-  <item>
-    <title>微弧氧化电源的工作原理：从工频交流到双极性脉冲</title>
-    <link>https://mao.nhpwr.com/blog/mao-power-supply-working-principle/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-power-supply-working-principle/</guid>
-    <pubDate>2026-12-10T08:00:00+08:00</pubDate>
-    <description>工频交流进来，出来的是一串可调的高压脉冲。中间要经过整流、逆变、高频变压、输出整流与脉冲成形，还要有毫秒级的限流保护。</description>
-  </item>
-  <item>
-    <title>铝合金微弧氧化工艺参数怎么定？</title>
-    <link>https://mao.nhpwr.com/blog/aluminum-alloy-mao-process-parameters/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/aluminum-alloy-mao-process-parameters/</guid>
-    <pubDate>2026-12-08T08:00:00+08:00</pubDate>
-    <description>没有放之四海而皆准的“配方”，但有一套可复现的调参顺序：先定电流密度与电压平台，再调频率/占空比，最后用分段曲线收尾。</description>
-  </item>
-  <item>
     <title>How to Select a Micro-Arc Oxidation Power Supply in 5 Steps</title>
     <link>https://mao.nhpwr.com/en/blog/how-to-select-mao-power-supply/</link>
     <guid isPermaLink="true">https://mao.nhpwr.com/en/blog/how-to-select-mao-power-supply/</guid>
     <pubDate>2026-12-08T08:00:00+08:00</pubDate>
     <description>From part material to power configuration: a practical five-step method with formula and worked example.</description>
-  </item>
-  <item>
-    <title>镁合金微弧氧化起弧难、易烧蚀，电源侧怎么调？</title>
-    <link>https://mao.nhpwr.com/blog/magnesium-mao-power-supply-tuning/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/magnesium-mao-power-supply-tuning/</guid>
-    <pubDate>2026-12-06T08:00:00+08:00</pubDate>
-    <description>镁合金活性高、膜层长得快，电源调得太“猛”就会局部烧蚀。记住三句话：低电流起步、分段升压、负脉冲收尾。</description>
-  </item>
-  <item>
-    <title>微弧氧化膜层不均匀、局部烧蚀？先从电源排查这 5 点</title>
-    <link>https://mao.nhpwr.com/blog/mao-coating-uniformity-troubleshooting/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-coating-uniformity-troubleshooting/</guid>
-    <pubDate>2026-12-04T08:00:00+08:00</pubDate>
-    <description>膜层花、边角焦、厚度差一倍——先别急着怀疑电源主板。按“电流准不准、压降大不大、挂具行不行、参数猛不猛、保护有没有动作”五步排查。</description>
   </item>
   <item>
     <title>Bipolar vs Unipolar Pulsed Power for Micro-Arc Oxidation</title>
