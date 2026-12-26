@@ -50,3 +50,18 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "no changes"; else git commit -m "content(daily): $(TZ=Asia/Shanghai date +%F) auto publish" && git push; fi
+
+      - name: Deploy dist to gh-pages (GitHub Pages)
+        run: |
+          rm -rf dist && mkdir -p dist
+          rsync -a --exclude='.git' --exclude='dist' --exclude='_build' --exclude='.github' --exclude='.gitignore' --exclude='README.md' ./ dist/
+          echo "mao.nhpwr.com" > dist/CNAME
+          touch dist/.nojekyll
+          cd dist
+          git init -q -b gh-pages
+          git config user.name "nhpwr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "deploy: $(TZ=Asia/Shanghai date '+%F %T')"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
+          echo "deployed $(git ls-files | wc -l) files to gh-pages"
