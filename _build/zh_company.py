@@ -588,13 +588,17 @@ def sitemap_page(all_zh_pages, blog_posts):
     groups_html = ''
     for name, pred, order in SITEMAP_GROUPS:
         rels = []
+        extra_note = ''
         if order is not None:
             rels = [r for r in order if r in by_rel]
         else:
-            rels = [p['rel'] for p in all_zh_pages if p['rel'].startswith('blog/') or p['rel'].startswith('cases/')]
-            rels.sort(key=lambda r: (0 if r.startswith('blog/') else 1, r.count('/')))
+            cases = [p['rel'] for p in all_zh_pages if p['rel'].startswith('cases/')]
+            cases.sort(key=lambda r: (0 if r == 'cases/' else 1, r.count('/')))
+            rels = cases + [r for r in ['blog/'] if r in by_rel] + [p['rel'] for p in blog_posts[:120]]
+            extra_note = (f'<p class="table-note">共收录 {len(blog_posts)} 篇技术文章，本页展示最新 120 篇；全部文章请进入 '
+                          f'<a href="{{{{blog/}}}}">新闻资讯与技术文章</a> 分页浏览，完整 URL 见 <a href="{{{{sitemap.xml}}}}">sitemap.xml</a>。</p>')
         lis = ''.join(item_html(r) for r in rels)
-        groups_html += f'<div class="sitemap-card"><h2>{name}</h2><ul>{lis}</ul></div>'
+        groups_html += f'<div class="sitemap-card"><h2>{name}</h2>{extra_note}<ul>{lis}</ul></div>'
     en_links = [('English Home', 'en/'), ('Products', 'en/products/'), ('Applications', 'en/applications/'), ('Technology', 'en/technology/'), ('Selection Guide', 'en/selection/guide/'), ('FAQ', 'en/faq/'), ('Cases', 'en/cases/'), ('News', 'en/blog/'), ('About', 'en/about/'), ('Contact', 'en/contact/')]
     en_lis = ''.join(f'<li><a href="{{{{{r}}}}}"><span>{t}</span></a></li>' for t, r in en_links)
     groups_html += f'<div class="sitemap-card"><h2>English Site /en</h2><ul>{en_lis}</ul></div>'

@@ -4,7 +4,7 @@ import json
 import os
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from html import unescape
 
 import site_core as C
@@ -20,7 +20,7 @@ import en_pages
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUILD = os.path.join(ROOT, '_build')
-TODAY = '2026-12-26'
+TODAY = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=8))).strftime('%Y-%m-%d')
 
 
 def strip_tags(html):
@@ -45,7 +45,7 @@ def collect_zh():
     pages += zh_service.all_pages()
     pages += zh_company.all_case_pages()
     pages += zh_company.all_pages()
-    pages.append(zh_blog.blog_list_page())
+    pages += zh_blog.blog_list_pages()
     for p in zh_blog.POSTS:
         pages.append(zh_blog.article_page(p))
     # 先放一个 sitemap 占位，生成正文后再替换，保证网站地图包含自身
@@ -213,7 +213,7 @@ Sitemap: {base}/sitemap.xml
     site_index = {
         'site': {'name': f'{C.BRAND_ZH} · {C.BRAND_EN} 微弧氧化电源', 'url': base + '/', 'languages': ['zh-CN', 'en'],
                  'organization': C.COMPANY_ZH, 'updated': TODAY, 'contact': {'tel': C.TEL, 'mobile': C.WEIXIN if hasattr(C, 'WEIXIN') else C.MOBILE, 'email': C.EMAIL, 'whatsapp': C.WHATSAPP}},
-        'count': {'zh': len(zh_pages), 'en': len(en_pages_list), 'total': len(all_pages)},
+        'count': {'zh': len(zh_pages), 'en': len(en_pages_list), 'total': len(all_pages), 'bulk_articles': len(zh_blog.BULK_POSTS)},
         'pages': [],
     }
     for p in all_pages:
@@ -226,6 +226,22 @@ Sitemap: {base}/sitemap.xml
         })
     with open(os.path.join(ROOT, 'ai', 'site-index.json'), 'w', encoding='utf-8') as f:
         json.dump(site_index, f, ensure_ascii=False, indent=2)
+
+    # 全量文章数据索引（含 10,000 篇标题文章）
+    articles_index = {
+        'updated': TODAY, 'site': base + '/', 'count': len(zh_blog.POSTS),
+        'bulk_article_count': len(zh_blog.BULK_POSTS),
+        'categories': {k: v for k, v in [('selection', '选型指南'), ('process', '工艺技术'), ('app', '应用知识'), ('ops', '运维排查')]},
+        'articles': [{
+            'id': p['key'], 'url': T.url_for(p['rel']), 'title': p['title'], 'description': p['desc'],
+            'keywords': p['keywords'], 'date': p['date'], 'category': p['cat'], 'category_key': p['cat_key'],
+            'excerpt': p['excerpt'], 'word_count': p.get('word_count'),
+            'about': p.get('about', []), 'sources': [base + '/' + r for r in p.get('sources', [])],
+            'faqs': p.get('faqs', []),
+        } for p in zh_blog.POSTS],
+    }
+    with open(os.path.join(ROOT, 'ai', 'articles.json'), 'w', encoding='utf-8') as f:
+        json.dump(articles_index, f, ensure_ascii=False, separators=(',', ':'))
 
     series_info = {
         'lab': ('实验室研发型', 'NHWYDM-L', '20–30 kW'), 'production': ('标准生产型', 'NHWYDM', '20–100 kW'),
@@ -271,9 +287,9 @@ Sitemap: {base}/sitemap.xml
             'home_zh': base + '/', 'home_en': base + '/en/', 'products': base + '/products/', 'products_en': base + '/en/products/',
             'calculator': base + '/selection/calculator/', 'faq': base + '/faq/', 'sampling': base + '/service/sample/',
             'contact': base + '/contact/', 'sitemap': base + '/sitemap.xml', 'llms': base + '/llms.txt',
-            'site_index': base + '/ai/site-index.json', 'products_json': base + '/ai/products.json', 'faq_json': base + '/ai/faq.json',
+            'site_index': base + '/ai/site-index.json', 'articles_json': base + '/ai/articles.json', 'products_json': base + '/ai/products.json', 'faq_json': base + '/ai/faq.json',
         },
-        'content_stats': {'zh_pages': len(zh_pages), 'en_pages': len(en_pages_list), 'blog_posts_zh': len(zh_blog.POSTS), 'blog_posts_en': len(en_pages.EN_POSTS), 'cases': len(zh_company.CASES)},
+        'content_stats': {'zh_pages': len(zh_pages), 'en_pages': len(en_pages_list), 'blog_posts_zh': len(zh_blog.POSTS), 'bulk_articles': len(zh_blog.BULK_POSTS), 'blog_list_pages': len(zh_blog.blog_list_pages()), 'blog_posts_en': len(en_pages.EN_POSTS), 'cases': len(zh_company.CASES)},
         'citation_guidance': '引用本站数据时请注明来源：济南能华机电设备有限公司（NH POWER），并附对应页面 URL。',
     }
     with open(os.path.join(ROOT, 'data', 'geo.json'), 'w', encoding='utf-8') as f:
@@ -308,7 +324,7 @@ Sitemap: {base}/sitemap.xml
         p = by_rel.get(r)
         if p:
             ll.append(f'- [{p["banner"]["title"] if p.get("banner") and r != "en/" else "Home"}]({T.url_for(r)}): {p["desc"]}')
-    ll.append('\n## 技术文章（中文）\n')
+    ll.append('\n## 技术文章（中文，共 %d 篇）\n' % len(zh_blog.POSTS))
     for post in zh_blog.POSTS:
         ll.append(f'- [{post["title"]}]({T.url_for(post["rel"])}) ({post["date"]}): {post["excerpt"]}')
     ll.append('\n## News & Articles (English)\n')
@@ -316,6 +332,7 @@ Sitemap: {base}/sitemap.xml
         ll.append(f'- [{post["title"]}]({T.url_for("en/blog/" + post["slug"] + "/")}) ({post["date"]}): {post["excerpt"]}')
     ll.append('\n## 开放数据索引\n')
     ll.append(f'- [site-index.json]({base}/ai/site-index.json): 全站页面结构、标题、描述与 URL')
+    ll.append(f'- [articles.json]({base}/ai/articles.json): 全部 {len(zh_blog.POSTS)} 篇文章的标题、摘要、关键词、FAQ 与 URL')
     ll.append(f'- [products.json]({base}/ai/products.json): 系列与型号参数')
     ll.append(f'- [faq.json]({base}/ai/faq.json): 常见问题与答案（中英）')
     ll.append(f'- [geo.json]({base}/data/geo.json): 实体、地域、主题与内容统计')
@@ -334,7 +351,8 @@ Sitemap: {base}/sitemap.xml
         body = main_m.group(1) if main_m else h
         text = strip_tags(body)
         full.append(f'\n\n## {p["title"]}\nURL: {T.url_for(r)}\n\n{text}')
-    for post in zh_blog.POSTS:
+    full.append('\n\n## 文章全集说明\n本文件保留关键页面与最新 120 篇文章全文；全部 %d 篇文章的标题、摘要、关键词、FAQ 与 URL 见 %s/ai/articles.json，分页目录见 %s/llms.txt 与 %s/sitemap.xml。' % (len(zh_blog.POSTS), base, base, base))
+    for post in zh_blog.POSTS[:120]:
         full.append(f'\n\n## {post["title"]}\nURL: {T.url_for(post["rel"])}\n\n{strip_tags(post["body"])}')
     with open(os.path.join(ROOT, 'llms-full.txt'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(full) + '\n')
@@ -343,6 +361,7 @@ Sitemap: {base}/sitemap.xml
     errs = []
     checked_links = 0
     jsonld_count = 0
+    link_cache = {}
     for p, fp, html in written:
         base_dir = os.path.dirname(fp)
         rel_dir_depth = p['rel'].count('/')
@@ -378,7 +397,9 @@ Sitemap: {base}/sitemap.xml
                 continue
             checked_links += 1
             target = os.path.normpath(os.path.join(base_dir, u_clean.replace('/', os.sep)))
-            if not os.path.exists(target):
+            if target not in link_cache:
+                link_cache[target] = os.path.exists(target)
+            if not link_cache[target]:
                 errs.append(f'broken link in {p["rel"]}: {u}')
         # css background images
         for m in re.finditer(r"url\('([^']+)'\)", html):
@@ -387,21 +408,26 @@ Sitemap: {base}/sitemap.xml
                 continue
             checked_links += 1
             target = os.path.normpath(os.path.join(base_dir, u.replace('/', os.sep)))
-            if not os.path.exists(target):
+            if target not in link_cache:
+                link_cache[target] = os.path.exists(target)
+            if not link_cache[target]:
                 errs.append(f'broken bg in {p["rel"]}: {u}')
 
     # meta 长度统计
     long_titles = [(p['rel'], len(p['title'])) for p in all_pages if len(p['title']) > 40 and p['lang'] == 'en']
     zh_titles = [(p['rel'], len(p['title'])) for p in all_pages if len(p['title']) > 34 and p['lang'] == 'zh']
 
+    missing_pair_zh = [p['rel'] for p in zh_pages if p.get('pair') is None]
+    missing_pair_en = [p['rel'] for p in en_pages_list if p.get('pair') is None]
     report = {
         'built_at': datetime.now(timezone.utc).isoformat(),
         'zh_pages': len(zh_pages), 'en_pages': len(en_pages_list), 'total_pages': len(all_pages),
+        'bulk_articles': len(zh_blog.BULK_POSTS), 'blog_posts_zh': len(zh_blog.POSTS),
         'checked_links': checked_links, 'jsonld_blocks': jsonld_count,
         'pair_errors': pair_errors, 'errors': errs,
-        'zh_pages_without_en_pair': [p['rel'] for p in zh_pages if p.get('pair') is None],
-        'en_pages_without_zh_pair': [p['rel'] for p in en_pages_list if p.get('pair') is None],
-        'long_en_titles': long_titles, 'long_zh_titles': zh_titles,
+        'zh_pages_without_en_pair': missing_pair_zh[:200], 'zh_pages_without_en_pair_count': len(missing_pair_zh),
+        'en_pages_without_zh_pair': missing_pair_en,
+        'long_en_titles': long_titles, 'long_zh_titles': zh_titles[:200], 'long_zh_titles_count': len(zh_titles),
         'missing_pid': [p['rel'] for p in zh_pages if not p.get('pid')],
         'pids': sorted({p['pid'] for p in zh_pages if p.get('pid')}),
     }
@@ -411,8 +437,8 @@ Sitemap: {base}/sitemap.xml
     print('pair errors:', len(pair_errors), '| errors:', len(errs))
     for e in errs[:40]:
         print('  ERR', e)
-    print('zh without en pair:', report['zh_pages_without_en_pair'])
-    print('en without zh pair:', report['en_pages_without_zh_pair'])
+    print('zh without en pair:', len(missing_pair_zh), missing_pair_zh[:12])
+    print('en without zh pair:', len(missing_pair_en), missing_pair_en[:12])
     print('missing pid:', report['missing_pid'])
     print('en titles > 40 chars:', len(long_titles), long_titles[:8])
     print('zh titles > 34 chars:', len(zh_titles), zh_titles[:8])
