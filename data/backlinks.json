@@ -1,0 +1,66 @@
+{
+  "site": "https://mao.nhpwr.com/",
+  "policy": {
+    "free_only": true,
+    "no_signup_required": true,
+    "no_captcha_bypass": true,
+    "public_page_verification_required": true,
+    "credential_policy": "no private tokens or cookies stored; public URLs only"
+  },
+  "updated_at": "2026-12-27T11:36:50+08:00",
+  "entries": [
+    {
+      "date": "2026-12-27",
+      "platform": "yeet.md",
+      "topic_title": "双极性脉冲微弧氧化电源选型：镁合金AM60B笔记本外壳正负脉冲比怎么留余量",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00001/",
+      "public_url": "https://yeet.md/s/DpGOUcHM",
+      "status": "published",
+      "link_verified": true,
+      "rel": "ugc nofollow noopener noreferrer",
+      "http_status": 200,
+      "verified_at": "2026-12-27T11:33:49+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-27",
+      "platform": "rentry.org",
+      "topic_title": "双极性脉冲微弧氧化电源选型：镁合金AM60B笔记本外壳正负脉冲比怎么留余量",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00001/",
+      "public_url": "https://rentry.org/b63q3usk",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-27T11:33:54+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-27",
+      "platform": "markdown.page",
+      "topic_title": "双极性脉冲微弧氧化电源选型：镁合金AM60B笔记本外壳正负脉冲比怎么留余量",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00001/",
+      "public_url": "https://markdown.page/AhvYd6vU",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2026-12-27T11:35:24+08:00",
+      "error": ""
+    }
+  ],
+  "summary": {
+    "total": 3,
+    "published": 3,
+    "submitted_unverified": 0,
+    "failed": 0,
+    "platforms": [
+      "markdown.page",
+      "rentry.org",
+      "yeet.md"
+    ]
+  }
+}
