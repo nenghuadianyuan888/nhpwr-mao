@@ -1,6 +1,17 @@
 {
- "last_date": "2026-12-27",
- "published": [],
- "run_at_utc": "2026-12-27T05:59:37Z",
+ "last_date": "2026-12-28",
+ "published": [
+  "https://mao.nhpwr.com/blog/mao-electrolyte-ti-medical-20261228/",
+  "https://mao.nhpwr.com/blog/mao-pretreat-ti-implant-20261228/",
+  "https://mao.nhpwr.com/blog/mao-inspect-ti-housing-20261228/",
+  "https://mao.nhpwr.com/blog/mao-params-ag-casing-20261228/",
+  "https://mao.nhpwr.com/blog/mao-trouble-cu-connector-20261228/",
+  "https://mao.nhpwr.com/blog/mao-select-al-marine-20261228/",
+  "https://mao.nhpwr.com/blog/mao-bipolar-al-radiator-20261228/",
+  "https://mao.nhpwr.com/blog/mao-cooling-al-housing-20261228/",
+  "https://mao.nhpwr.com/blog/mao-energy-al-wheel-20261228/",
+  "https://mao.nhpwr.com/blog/mao-fixture-al-diecast-20261228/"
+ ],
+ "run_at_utc": "2026-12-28T06:56:43Z",
  "runner": "github-actions"
 }

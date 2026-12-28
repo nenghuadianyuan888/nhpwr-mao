@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "entity": {
     "name": "济南能华机电设备有限公司",
     "name_en": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
@@ -62,9 +62,9 @@
     "faq_json": "https://mao.nhpwr.com/ai/faq.json"
   },
   "content_stats": {
-    "zh_pages": 10243,
+    "zh_pages": 10253,
     "en_pages": 55,
-    "blog_posts_zh": 10022,
+    "blog_posts_zh": 10032,
     "bulk_articles": 10000,
     "blog_list_pages": 168,
     "blog_posts_en": 4,
