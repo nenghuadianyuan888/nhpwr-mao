@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2026-12-27T11:40:19+08:00",
+  "updated_at": "2026-12-28T16:00:49+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -50,11 +50,53 @@
       "http_status": 200,
       "verified_at": "2026-12-27T11:35:24+08:00",
       "error": ""
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "yeet.md",
+      "topic_title": "微弧氧化电源怎么选？按3003铝板材质、面积和膜厚3步定功率",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00162/",
+      "public_url": "https://yeet.md/s/uWbC5AF8",
+      "status": "published",
+      "link_verified": true,
+      "rel": "ugc nofollow noopener noreferrer",
+      "http_status": 200,
+      "verified_at": "2026-12-28T16:00:41+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "rentry.org",
+      "topic_title": "微弧氧化电源怎么选？按3003铝板材质、面积和膜厚3步定功率",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00162/",
+      "public_url": "https://rentry.org/imf9hrg6",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-28T16:00:45+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "markdown.page",
+      "topic_title": "微弧氧化电源怎么选？按3003铝板材质、面积和膜厚3步定功率",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00162/",
+      "public_url": "https://markdown.page/34tY-_Dm",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2026-12-28T16:00:49+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 3,
-    "published": 3,
+    "total": 6,
+    "published": 6,
     "submitted_unverified": 0,
     "failed": 0,
     "platforms": [
