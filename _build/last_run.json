@@ -1,17 +1,17 @@
 {
- "last_date": "2026-12-28",
+ "last_date": "2026-12-29",
  "published": [
-  "https://mao.nhpwr.com/blog/mao-electrolyte-ti-medical-20261228/",
-  "https://mao.nhpwr.com/blog/mao-pretreat-ti-implant-20261228/",
-  "https://mao.nhpwr.com/blog/mao-inspect-ti-housing-20261228/",
-  "https://mao.nhpwr.com/blog/mao-params-ag-casing-20261228/",
-  "https://mao.nhpwr.com/blog/mao-trouble-cu-connector-20261228/",
-  "https://mao.nhpwr.com/blog/mao-select-al-marine-20261228/",
-  "https://mao.nhpwr.com/blog/mao-bipolar-al-radiator-20261228/",
-  "https://mao.nhpwr.com/blog/mao-cooling-al-housing-20261228/",
-  "https://mao.nhpwr.com/blog/mao-energy-al-wheel-20261228/",
-  "https://mao.nhpwr.com/blog/mao-fixture-al-diecast-20261228/"
+  "https://mao.nhpwr.com/blog/mao-cooling-al-profile-20261229/",
+  "https://mao.nhpwr.com/blog/mao-energy-al-lithium-20261229/",
+  "https://mao.nhpwr.com/blog/mao-fixture-al-7075-20261229/",
+  "https://mao.nhpwr.com/blog/mao-electrolyte-mg-casting-20261229/",
+  "https://mao.nhpwr.com/blog/mao-pretreat-mg-notebook-20261229/",
+  "https://mao.nhpwr.com/blog/mao-inspect-mg-auto-20261229/",
+  "https://mao.nhpwr.com/blog/mao-params-ti-medical-20261229/",
+  "https://mao.nhpwr.com/blog/mao-trouble-ti-implant-20261229/",
+  "https://mao.nhpwr.com/blog/mao-select-ti-housing-20261229/",
+  "https://mao.nhpwr.com/blog/mao-bipolar-ag-casing-20261229/"
  ],
- "run_at_utc": "2026-12-28T06:56:43Z",
+ "run_at_utc": "2026-12-29T07:24:04Z",
  "runner": "github-actions"
 }
