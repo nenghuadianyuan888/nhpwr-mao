@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2026-12-28T16:00:49+08:00",
+  "updated_at": "2026-12-29T16:16:49+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -92,11 +92,53 @@
       "http_status": 200,
       "verified_at": "2026-12-28T16:00:49+08:00",
       "error": ""
+    },
+    {
+      "date": "2026-12-29",
+      "platform": "yeet.md",
+      "topic_title": "储能设备产线扩产：30kW微弧氧化电源选型与容量预留",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00323/",
+      "public_url": "https://yeet.md/s/M8pdD0Co",
+      "status": "published",
+      "link_verified": true,
+      "rel": "ugc nofollow noopener noreferrer",
+      "http_status": 200,
+      "verified_at": "2026-12-29T16:16:42+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-29",
+      "platform": "rentry.org",
+      "topic_title": "储能设备产线扩产：30kW微弧氧化电源选型与容量预留",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00323/",
+      "public_url": "https://rentry.org/yig6s3tm",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-29T16:16:45+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-29",
+      "platform": "markdown.page",
+      "topic_title": "储能设备产线扩产：30kW微弧氧化电源选型与容量预留",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00323/",
+      "public_url": "https://markdown.page/bEbJVlSY",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2026-12-29T16:16:49+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 6,
-    "published": 6,
+    "total": 9,
+    "published": 9,
     "submitted_unverified": 0,
     "failed": 0,
     "platforms": [
