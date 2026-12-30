@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2026-12-29T16:16:49+08:00",
+  "updated_at": "2026-12-30T15:52:30+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -134,11 +134,53 @@
       "http_status": 200,
       "verified_at": "2026-12-29T16:16:49+08:00",
       "error": ""
+    },
+    {
+      "date": "2026-12-30",
+      "platform": "yeet.md",
+      "topic_title": "30kW微弧氧化电源适合多大处理面积？工业装备选型算例",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00484/",
+      "public_url": "https://yeet.md/s/FpktsXSY",
+      "status": "published",
+      "link_verified": true,
+      "rel": "ugc nofollow noopener noreferrer",
+      "http_status": 200,
+      "verified_at": "2026-12-30T15:52:23+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-30",
+      "platform": "rentry.org",
+      "topic_title": "30kW微弧氧化电源适合多大处理面积？工业装备选型算例",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00484/",
+      "public_url": "https://rentry.org/owwx4pk6",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-30T15:52:27+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-30",
+      "platform": "markdown.page",
+      "topic_title": "30kW微弧氧化电源适合多大处理面积？工业装备选型算例",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00484/",
+      "public_url": "https://markdown.page/-aYAKqDU",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2026-12-30T15:52:30+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 9,
-    "published": 9,
+    "total": 12,
+    "published": 12,
     "submitted_unverified": 0,
     "failed": 0,
     "platforms": [
