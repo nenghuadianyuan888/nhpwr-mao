@@ -1,17 +1,17 @@
 {
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "published": [
-  "https://mao.nhpwr.com/blog/mao-cooling-al-profile-20261229/",
-  "https://mao.nhpwr.com/blog/mao-energy-al-lithium-20261229/",
-  "https://mao.nhpwr.com/blog/mao-fixture-al-7075-20261229/",
-  "https://mao.nhpwr.com/blog/mao-electrolyte-mg-casting-20261229/",
-  "https://mao.nhpwr.com/blog/mao-pretreat-mg-notebook-20261229/",
-  "https://mao.nhpwr.com/blog/mao-inspect-mg-auto-20261229/",
-  "https://mao.nhpwr.com/blog/mao-params-ti-medical-20261229/",
-  "https://mao.nhpwr.com/blog/mao-trouble-ti-implant-20261229/",
-  "https://mao.nhpwr.com/blog/mao-select-ti-housing-20261229/",
-  "https://mao.nhpwr.com/blog/mao-bipolar-ag-casing-20261229/"
+  "https://mao.nhpwr.com/blog/mao-trouble-cu-connector-20261230/",
+  "https://mao.nhpwr.com/blog/mao-select-al-marine-20261230/",
+  "https://mao.nhpwr.com/blog/mao-bipolar-al-radiator-20261230/",
+  "https://mao.nhpwr.com/blog/mao-cooling-al-housing-20261230/",
+  "https://mao.nhpwr.com/blog/mao-energy-al-wheel-20261230/",
+  "https://mao.nhpwr.com/blog/mao-fixture-al-diecast-20261230/",
+  "https://mao.nhpwr.com/blog/mao-electrolyte-al-profile-20261230/",
+  "https://mao.nhpwr.com/blog/mao-pretreat-al-lithium-20261230/",
+  "https://mao.nhpwr.com/blog/mao-inspect-al-7075-20261230/",
+  "https://mao.nhpwr.com/blog/mao-params-mg-casting-20261230/"
  ],
- "run_at_utc": "2026-12-29T07:24:04Z",
+ "run_at_utc": "2026-12-30T06:49:32Z",
  "runner": "github-actions"
 }
