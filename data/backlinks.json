@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2026-12-30T15:52:30+08:00",
+  "updated_at": "2026-12-31T15:55:16+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -176,13 +176,55 @@
       "http_status": 200,
       "verified_at": "2026-12-30T15:52:30+08:00",
       "error": ""
+    },
+    {
+      "date": "2026-12-31",
+      "platform": "yeet.md",
+      "topic_title": "100kW微弧氧化电源适合多大处理面积？汽车零部件选型算例",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00645/",
+      "public_url": "",
+      "status": "failed",
+      "link_verified": false,
+      "rel": "",
+      "http_status": null,
+      "verified_at": "",
+      "error": "RuntimeError: yeet.md HTTP 422: {\"error\":\"Too many recent snapshots link to nhpwr.com. Remove that link, or sign in with GitHub at yeet.md and publish from there.\",\"code\":\"repeated-site\",\"site"
+    },
+    {
+      "date": "2026-12-31",
+      "platform": "rentry.org",
+      "topic_title": "100kW微弧氧化电源适合多大处理面积？汽车零部件选型算例",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00645/",
+      "public_url": "https://rentry.org/5hh8ehzm",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-31T15:55:13+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-31",
+      "platform": "markdown.page",
+      "topic_title": "100kW微弧氧化电源适合多大处理面积？汽车零部件选型算例",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00645/",
+      "public_url": "https://markdown.page/wtaBsAQA",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2026-12-31T15:55:16+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 12,
-    "published": 12,
+    "total": 15,
+    "published": 14,
     "submitted_unverified": 0,
-    "failed": 0,
+    "failed": 1,
     "platforms": [
       "markdown.page",
       "rentry.org",
