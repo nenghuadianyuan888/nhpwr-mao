@@ -6,7 +6,77 @@
   <atom:link href="https://mao.nhpwr.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>微弧氧化电源选型、工艺参数、双极性脉冲与应用知识，由济南能华机电设备有限公司技术团队更新。</description>
   <language>zh-CN</language>
-  <lastBuildDate>2026-12-30T08:00:00+08:00</lastBuildDate>
+  <lastBuildDate>2026-12-31T08:00:00+08:00</lastBuildDate>
+  <item>
+    <title>镁合金笔记本外壳微弧氧化前处理工艺怎么做？决定 12μm 膜层均匀度的第一步</title>
+    <link>https://mao.nhpwr.com/blog/mao-pretreat-mg-notebook-20261231/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-pretreat-mg-notebook-20261231/</guid>
+    <pubDate>2026-12-31T08:00:00+08:00</pubDate>
+    <description>很多AZ31 镁合金镁合金笔记本外壳的膜层缺陷，其实在入槽之前就注定了。微弧氧化前处理工艺做得好不好，直接决定后面的电源参数能不能“照着曲线走”。下面按 20kW 线体的常见流程拆解…</description>
+  </item>
+  <item>
+    <title>汽车镁合金方向盘骨架微弧氧化膜层检测怎么做？膜厚、硬度、耐蚀与外观四查法</title>
+    <link>https://mao.nhpwr.com/blog/mao-inspect-mg-auto-20261231/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-inspect-mg-auto-20261231/</guid>
+    <pubDate>2026-12-31T08:00:00+08:00</pubDate>
+    <description>做完AM60B 镁合金汽车镁合金方向盘骨架的微弧氧化，不能只看“颜色对不对”。微弧氧化膜层检测建议按膜厚、硬度、耐蚀、外观四项逐批记录，以下以目标膜厚 25μm、50kW 批产工况为例说明…</description>
+  </item>
+  <item>
+    <title>钛合金医疗器械零件微弧氧化电源参数怎么设？25μm 膜层的参考窗口</title>
+    <link>https://mao.nhpwr.com/blog/mao-params-ti-medical-20261231/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-params-ti-medical-20261231/</guid>
+    <pubDate>2026-12-31T08:00:00+08:00</pubDate>
+    <description>把TC4 钛合金钛合金医疗器械零件的微弧氧化做稳定，第一步不是反复试槽液，而是把钛合金医疗器械零件微弧氧化电源参数框在一个可复现的窗口里。下面按单挂 1.5 dm²、目标膜厚 25 μm 给出 30kW 机型的参考参数…</description>
+  </item>
+  <item>
+    <title>钛合金植入体棱角处膜层偏薄？微弧氧化电源故障排查先从这 5 点入手</title>
+    <link>https://mao.nhpwr.com/blog/mao-trouble-ti-implant-20261231/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-trouble-ti-implant-20261231/</guid>
+    <pubDate>2026-12-31T08:00:00+08:00</pubDate>
+    <description>TA2 纯钛钛合金植入体做微弧氧化时出现棱角处膜层偏薄，很多现场第一反应是怀疑槽液或前处理，但按微弧氧化电源故障排查的顺序看，电源侧的原因往往占了六成。下面以 20kW 电源、单挂 0.8 dm²、设定 7 A/dm² …</description>
+  </item>
+  <item>
+    <title>钛合金轻量化壳体微弧氧化电源选型算例：2.2 dm² 单挂该配多大功率</title>
+    <link>https://mao.nhpwr.com/blog/mao-select-ti-housing-20261231/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-select-ti-housing-20261231/</guid>
+    <pubDate>2026-12-31T08:00:00+08:00</pubDate>
+    <description>做微弧氧化电源选型时，最容易犯的错是只按工件外形尺寸猜功率。以TC4 钛合金钛合金轻量化壳体为例，单挂有效成膜面积 2.2 dm²，电流密度 9 A/dm²，工艺电压 500 V，三步就能算出该配多大。直接推荐 50kW…</description>
+  </item>
+  <item>
+    <title>舰船铝合金壳体为什么适合双极性脉冲微弧氧化电源？正负脉冲比与反向电压这样调（工程师答疑）</title>
+    <link>https://mao.nhpwr.com/blog/mao-bipolar-ag-casing-20261231/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-bipolar-ag-casing-20261231/</guid>
+    <pubDate>2026-12-31T08:00:00+08:00</pubDate>
+    <description>5A06 铝合金舰船铝合金壳体形状复杂、棱角和深孔多，单极性电源只输出正向脉冲，容易在尖角处集中放电。改用双极性脉冲微弧氧化电源后，正负脉冲比可在 1:1–15:1 之间独立调节，下面给出 100kW 双极性机型的调参思…</description>
+  </item>
+  <item>
+    <title>20kW 微弧氧化电源冷却怎么配？铜排连接件连续生产的温升账（工程师答疑）</title>
+    <link>https://mao.nhpwr.com/blog/mao-cooling-cu-connector-20261231/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-cooling-cu-connector-20261231/</guid>
+    <pubDate>2026-12-31T08:00:00+08:00</pubDate>
+    <description>铜排连接件要连续走 15 min 一挂、一天十几挂，微弧氧化电源冷却和槽液温控就决定了节拍能不能稳住。以 20kW 电源、单挂 0.6 dm²、占空比 15% 的工况为例，算一算热量从哪里来、该怎么散…</description>
+  </item>
+  <item>
+    <title>船用铝合金件微弧氧化电源能耗怎么算？单挂 3.0 dm² 的电费与效率账（工程师答疑）</title>
+    <link>https://mao.nhpwr.com/blog/mao-energy-al-marine-20261231/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-energy-al-marine-20261231/</guid>
+    <pubDate>2026-12-31T08:00:00+08:00</pubDate>
+    <description>报价时把电费算清，5083 铝合金船用铝合金件的单件成本才有底。微弧氧化电源能耗取决于工艺功率、占空比与运行时长，下面用 50kW 电源、单挂 3.0 dm²、30 min 一挂的工况算一笔账…</description>
+  </item>
+  <item>
+    <title>铝散热器批量生产的微弧氧化挂具设计：接触点、装挂方式与电流分布（工程师答疑）</title>
+    <link>https://mao.nhpwr.com/blog/mao-fixture-al-radiator-20261231/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-fixture-al-radiator-20261231/</guid>
+    <pubDate>2026-12-31T08:00:00+08:00</pubDate>
+    <description>6061 铝合金铝散热器上挂做 50kW 线体时，微弧氧化挂具设计往往比电源参数更影响良率。挂不牢、接不匀，再好的电源也只能“有力使不出”。下面结合单挂 4.0 dm²、12 A/dm² 的工况讲清挂具的三件事…</description>
+  </item>
+  <item>
+    <title>3C 铝外壳微弧氧化槽液温度控制：25℃ 窗口下电源与冷却怎么配合（工程师答疑）</title>
+    <link>https://mao.nhpwr.com/blog/mao-electrolyte-al-housing-20261231/</link>
+    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-electrolyte-al-housing-20261231/</guid>
+    <pubDate>2026-12-31T08:00:00+08:00</pubDate>
+    <description>微弧氧化槽液既是介质也是“散热器”，6063 铝合金3C 铝外壳生产中如果微弧氧化槽液温度控制失守，膜层颜色、厚度甚至电源保护动作都会跟着波动。以下结合 30kW 机型、目标温度 25℃ 的窗口说明如何配合…</description>
+  </item>
   <item>
     <title>铜排连接件表面粗糙起粉？微弧氧化电源故障排查先从这 5 点入手</title>
     <link>https://mao.nhpwr.com/blog/mao-trouble-cu-connector-20261230/</link>
@@ -41,76 +111,6 @@
     <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-energy-al-wheel-20261230/</guid>
     <pubDate>2026-12-30T08:00:00+08:00</pubDate>
     <description>报价时把电费算清，A356 铸造铝合金汽车铝轮毂的单件成本才有底。微弧氧化电源能耗取决于工艺功率、占空比与运行时长，下面用 100kW 电源、单挂 6.5 dm²、45 min 一挂的工况算一笔账…</description>
-  </item>
-  <item>
-    <title>压铸铝壳体批量生产的微弧氧化挂具设计：接触点、装挂方式与电流分布（实战复盘）</title>
-    <link>https://mao.nhpwr.com/blog/mao-fixture-al-diecast-20261230/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-fixture-al-diecast-20261230/</guid>
-    <pubDate>2026-12-30T08:00:00+08:00</pubDate>
-    <description>ADC12 压铸铝压铸铝壳体上挂做 30kW 线体时，微弧氧化挂具设计往往比电源参数更影响良率。挂不牢、接不匀，再好的电源也只能“有力使不出”。下面结合单挂 2.0 dm²、11 A/dm² 的工况讲清挂具的三件事…</description>
-  </item>
-  <item>
-    <title>铝型材结构件微弧氧化槽液温度控制：30℃ 窗口下电源与冷却怎么配合（实战复盘）</title>
-    <link>https://mao.nhpwr.com/blog/mao-electrolyte-al-profile-20261230/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-electrolyte-al-profile-20261230/</guid>
-    <pubDate>2026-12-30T08:00:00+08:00</pubDate>
-    <description>微弧氧化槽液既是介质也是“散热器”，6063 铝型材铝型材结构件生产中如果微弧氧化槽液温度控制失守，膜层颜色、厚度甚至电源保护动作都会跟着波动。以下结合 50kW 机型、目标温度 30℃ 的窗口说明如何配合…</description>
-  </item>
-  <item>
-    <title>航空航天铝锂合金件微弧氧化前处理工艺怎么做？决定 18μm 膜层均匀度的第一步（实战复盘）</title>
-    <link>https://mao.nhpwr.com/blog/mao-pretreat-al-lithium-20261230/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-pretreat-al-lithium-20261230/</guid>
-    <pubDate>2026-12-30T08:00:00+08:00</pubDate>
-    <description>很多铝锂合金航空航天铝锂合金件的膜层缺陷，其实在入槽之前就注定了。微弧氧化前处理工艺做得好不好，直接决定后面的电源参数能不能“照着曲线走”。下面按 50kW 线体的常见流程拆解…</description>
-  </item>
-  <item>
-    <title>7075 承力结构件微弧氧化膜层检测怎么做？膜厚、硬度、耐蚀与外观四查法（实战复盘）</title>
-    <link>https://mao.nhpwr.com/blog/mao-inspect-al-7075-20261230/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-inspect-al-7075-20261230/</guid>
-    <pubDate>2026-12-30T08:00:00+08:00</pubDate>
-    <description>做完7075 高强铝合金7075 承力结构件的微弧氧化，不能只看“颜色对不对”。微弧氧化膜层检测建议按膜厚、硬度、耐蚀、外观四项逐批记录，以下以目标膜厚 20μm、30kW 批产工况为例说明…</description>
-  </item>
-  <item>
-    <title>镁合金压铸件微弧氧化电源参数怎么设？20μm 膜层的参考窗口（实战复盘）</title>
-    <link>https://mao.nhpwr.com/blog/mao-params-mg-casting-20261230/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-params-mg-casting-20261230/</guid>
-    <pubDate>2026-12-30T08:00:00+08:00</pubDate>
-    <description>把AZ91D 镁合金镁合金压铸件的微弧氧化做稳定，第一步不是反复试槽液，而是把镁合金压铸件微弧氧化电源参数框在一个可复现的窗口里。下面按单挂 2.5 dm²、目标膜厚 20 μm 给出 30kW 机型的参考参数，起槽后按…</description>
-  </item>
-  <item>
-    <title>50kW 微弧氧化电源冷却怎么配？铝型材结构件连续生产的温升账</title>
-    <link>https://mao.nhpwr.com/blog/mao-cooling-al-profile-20261229/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-cooling-al-profile-20261229/</guid>
-    <pubDate>2026-12-29T08:00:00+08:00</pubDate>
-    <description>铝型材结构件要连续走 38 min 一挂、一天十几挂，微弧氧化电源冷却和槽液温控就决定了节拍能不能稳住。以 50kW 电源、单挂 3.2 dm²、占空比 28% 的工况为例，算一算热量从哪里来、该怎么散…</description>
-  </item>
-  <item>
-    <title>航空航天铝锂合金件微弧氧化电源能耗怎么算？单挂 1.2 dm² 的电费与效率账</title>
-    <link>https://mao.nhpwr.com/blog/mao-energy-al-lithium-20261229/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-energy-al-lithium-20261229/</guid>
-    <pubDate>2026-12-29T08:00:00+08:00</pubDate>
-    <description>报价时把电费算清，铝锂合金航空航天铝锂合金件的单件成本才有底。微弧氧化电源能耗取决于工艺功率、占空比与运行时长，下面用 50kW 电源、单挂 1.2 dm²、30 min 一挂的工况算一笔账…</description>
-  </item>
-  <item>
-    <title>7075 承力结构件批量生产的微弧氧化挂具设计：接触点、装挂方式与电流分布</title>
-    <link>https://mao.nhpwr.com/blog/mao-fixture-al-7075-20261229/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-fixture-al-7075-20261229/</guid>
-    <pubDate>2026-12-29T08:00:00+08:00</pubDate>
-    <description>7075 高强铝合金7075 承力结构件上挂做 30kW 线体时，微弧氧化挂具设计往往比电源参数更影响良率。挂不牢、接不匀，再好的电源也只能“有力使不出”。下面结合单挂 1.2 dm²、8 A/dm² 的工况讲清挂具的三…</description>
-  </item>
-  <item>
-    <title>镁合金压铸件微弧氧化槽液温度控制：22℃ 窗口下电源与冷却怎么配合</title>
-    <link>https://mao.nhpwr.com/blog/mao-electrolyte-mg-casting-20261229/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-electrolyte-mg-casting-20261229/</guid>
-    <pubDate>2026-12-29T08:00:00+08:00</pubDate>
-    <description>微弧氧化槽液既是介质也是“散热器”，AZ91D 镁合金镁合金压铸件生产中如果微弧氧化槽液温度控制失守，膜层颜色、厚度甚至电源保护动作都会跟着波动。以下结合 30kW 机型、目标温度 22℃ 的窗口说明如何配合…</description>
-  </item>
-  <item>
-    <title>镁合金笔记本外壳微弧氧化前处理工艺怎么做？决定 12μm 膜层均匀度的第一步</title>
-    <link>https://mao.nhpwr.com/blog/mao-pretreat-mg-notebook-20261229/</link>
-    <guid isPermaLink="true">https://mao.nhpwr.com/blog/mao-pretreat-mg-notebook-20261229/</guid>
-    <pubDate>2026-12-29T08:00:00+08:00</pubDate>
-    <description>很多AZ31 镁合金镁合金笔记本外壳的膜层缺陷，其实在入槽之前就注定了。微弧氧化前处理工艺做得好不好，直接决定后面的电源参数能不能“照着曲线走”。下面按 20kW 线体的常见流程拆解…</description>
   </item>
   <item>
     <title>Micro-Arc Oxidation Explained: Process, Coating and the Role of the Power Supply</title>
