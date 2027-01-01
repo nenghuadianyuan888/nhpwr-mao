@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2026-12-31T15:55:16+08:00",
+  "updated_at": "2027-01-01T16:09:51+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -218,13 +218,55 @@
       "http_status": 200,
       "verified_at": "2026-12-31T15:55:16+08:00",
       "error": ""
+    },
+    {
+      "date": "2027-01-01",
+      "platform": "yeet.md",
+      "topic_title": "产线扩产微弧氧化电源怎么配？从膜层目标到配置清单的选型清单",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00806/",
+      "public_url": "",
+      "status": "failed",
+      "link_verified": false,
+      "rel": "",
+      "http_status": null,
+      "verified_at": "",
+      "error": "RuntimeError: yeet.md HTTP 422: {\"error\":\"Too many recent snapshots link to nhpwr.com. Remove that link, or sign in with GitHub at yeet.md and publish from there.\",\"code\":\"repeated-site\",\"site"
+    },
+    {
+      "date": "2027-01-01",
+      "platform": "rentry.org",
+      "topic_title": "产线扩产微弧氧化电源怎么配？从膜层目标到配置清单的选型清单",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00806/",
+      "public_url": "https://rentry.org/u4yz5muh",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2027-01-01T16:09:48+08:00",
+      "error": ""
+    },
+    {
+      "date": "2027-01-01",
+      "platform": "markdown.page",
+      "topic_title": "产线扩产微弧氧化电源怎么配？从膜层目标到配置清单的选型清单",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00806/",
+      "public_url": "https://markdown.page/2xtvExm1",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2027-01-01T16:09:51+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 15,
-    "published": 14,
+    "total": 18,
+    "published": 16,
     "submitted_unverified": 0,
-    "failed": 1,
+    "failed": 2,
     "platforms": [
       "markdown.page",
       "rentry.org",
