@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2027-01-01T16:09:51+08:00",
+  "updated_at": "2027-01-02T15:42:06+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -260,13 +260,55 @@
       "http_status": 200,
       "verified_at": "2027-01-01T16:09:51+08:00",
       "error": ""
+    },
+    {
+      "date": "2027-01-02",
+      "platform": "yeet.md",
+      "topic_title": "3C电子产线扩产：20–300kW微弧氧化电源选型与容量预留",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00967/",
+      "public_url": "",
+      "status": "failed",
+      "link_verified": false,
+      "rel": "",
+      "http_status": null,
+      "verified_at": "",
+      "error": "RuntimeError: yeet.md HTTP 422: {\"error\":\"Too many recent snapshots link to nhpwr.com. Remove that link, or sign in with GitHub at yeet.md and publish from there.\",\"code\":\"repeated-site\",\"site"
+    },
+    {
+      "date": "2027-01-02",
+      "platform": "rentry.org",
+      "topic_title": "3C电子产线扩产：20–300kW微弧氧化电源选型与容量预留",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00967/",
+      "public_url": "https://rentry.org/htw67scx",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2027-01-02T15:42:02+08:00",
+      "error": ""
+    },
+    {
+      "date": "2027-01-02",
+      "platform": "markdown.page",
+      "topic_title": "3C电子产线扩产：20–300kW微弧氧化电源选型与容量预留",
+      "target_url": "https://mao.nhpwr.com/",
+      "article_url": "https://mao.nhpwr.com/blog/mao-bulk-00967/",
+      "public_url": "https://markdown.page/1jJm-a1g",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2027-01-02T15:42:06+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 18,
-    "published": 16,
+    "total": 21,
+    "published": 18,
     "submitted_unverified": 0,
-    "failed": 2,
+    "failed": 3,
     "platforms": [
       "markdown.page",
       "rentry.org",
